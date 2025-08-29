@@ -1,0 +1,93 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+.env
+*.egg-info/
+dist/
+build/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+data/
+datasets/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.sql.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Analysis outputs
+progress/
+output/
+results/
+reports/
+*.pdf
+
+# Credentials and secrets
+credentials.json
+secrets.yaml
+*.key
+*.pem
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.cache
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Documentation builds
+docs/_build/
+site/
+
+# Test coverage
+htmlcov/
+.coverage
+.pytest_cache/
+coverage.xml
+*.cover
+
+# OS Files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Project specific
+home_task_final.zip
+home_task_vf 2/dataset.csv
+*.pyc
