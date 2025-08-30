@@ -1,0 +1,185 @@
+{
+  "timestamp": "2025-08-29T22:02:51.140527",
+  "executive_summary": {
+    "overall_health_score": 50.0,
+    "data_quality_rating": "MODERATE - Requires attention",
+    "validation_pass_rate": 50.0,
+    "critical_issues_count": 2,
+    "total_financial_impact": 138256.31,
+    "recommendation": "Address subscription negative values before final analysis"
+  },
+  "critical_findings": [
+    {
+      "finding_id": "CF001",
+      "title": "Gross Profit Calculation Discrepancy",
+      "severity": "HIGH",
+      "confidence": 98,
+      "description": "Mathematical inconsistency detected between reported GP and calculated GP (Revenue - Costs)",
+      "impact": {
+        "financial": 138256.31,
+        "percentage_of_total_gp": 1.66,
+        "affected_accounts": [
+          "Revolut Retail",
+          "Treasury"
+        ]
+      },
+      "root_cause": "Subscription revenues incorrectly classified as costs (negative values)",
+      "evidence": {
+        "revolut_retail_discrepancy": {
+          "level": "account_level_1",
+          "account": "Revolut Retail",
+          "revenue": 10932753.54,
+          "costs": 7557029.89,
+          "reported_gp": 3513965.45,
+          "calculated_gp": 3375723.65,
+          "difference": 138241.8
+        },
+        "treasury_discrepancy": {
+          "level": "account_level_1",
+          "account": "Treasury",
+          "revenue": 3501880.81,
+          "costs": 14.51,
+          "reported_gp": 3501880.81,
+          "calculated_gp": 3501866.3,
+          "difference": 14.51
+        }
+      }
+    },
+    {
+      "finding_id": "CF002",
+      "title": "Invalid Negative Revenue Classifications",
+      "severity": "HIGH",
+      "confidence": 100,
+      "description": "11,032 subscription transactions incorrectly showing negative values",
+      "impact": {
+        "records_affected": 11032,
+        "financial_impact": 138256.31,
+        "users_affected": 10992,
+        "percentage_of_users": 5.74
+      },
+      "breakdown": {
+        "subscriptions": {
+          "count": 11010,
+          "amount": -138241.8,
+          "likely_cause": "Refunds or chargebacks incorrectly classified"
+        },
+        "interest_income": {
+          "count": 22,
+          "amount": -14.51,
+          "likely_cause": "Interest adjustments or corrections"
+        }
+      }
+    }
+  ],
+  "detailed_analysis": {
+    "subscription_anomalies": {
+      "total_negative_subscriptions": 11010,
+      "date_distribution": {
+        "start": "2024-04-25",
+        "end": "2024-07-23",
+        "peak_date": "2024-07-07"
+      },
+      "plan_distribution": {
+        "PREMIUM": 5285,
+        "METAL": 3171,
+        "PLUS": 1408,
+        "STANDARD": 853,
+        "ULTRA": 293
+      },
+      "average_negative_amount": -12.56,
+      "median_negative_amount": -5.19,
+      "hypothesis": "These appear to be subscription refunds or chargebacks that should be in a separate 'Refunds' category"
+    },
+    "statistical_anomalies": {
+      "outliers_detected": 831,
+      "outlier_percentage": 0.42,
+      "extreme_values": {
+        "max_transaction": 146030.0,
+        "min_transaction": -16827.3
+      },
+      "assessment": "Statistical distribution appears normal with expected outliers for financial data"
+    },
+    "hierarchy_integrity": {
+      "status": "PASSED",
+      "confidence": 100,
+      "account_structure": {
+        "Revolut Business": {
+          "unique_l2": 7,
+          "unique_l3": 19,
+          "unique_l4": 23,
+          "total_amount": 1328042.87,
+          "record_count": 902
+        },
+        "Revolut Retail": {
+          "unique_l2": 8,
+          "unique_l3": 22,
+          "unique_l4": 41,
+          "total_amount": 3513965.45,
+          "record_count": 115570
+        },
+        "Treasury": {
+          "unique_l2": 2,
+          "unique_l3": 2,
+          "unique_l4": 1,
+          "total_amount": 3501880.81,
+          "record_count": 79715
+        }
+      },
+      "assessment": "Account hierarchy rollups are mathematically consistent"
+    }
+  },
+  "recommendations": [
+    {
+      "priority": 1,
+      "category": "Data Classification",
+      "action": "Reclassify negative subscription amounts",
+      "details": "Create separate categories for 'Subscription Refunds' and 'Subscription Chargebacks' instead of negative revenues",
+      "impact": "Will resolve \u00a3138,241.80 discrepancy",
+      "effort": "LOW"
+    },
+    {
+      "priority": 2,
+      "category": "Data Quality",
+      "action": "Review interest income negative values",
+      "details": "Investigate 22 negative interest income transactions for potential data errors",
+      "impact": "Minor impact of \u00a314.51",
+      "effort": "LOW"
+    },
+    {
+      "priority": 3,
+      "category": "Process Improvement",
+      "action": "Implement business rules validation",
+      "details": "Add automated checks to prevent negative values in revenue categories during data ingestion",
+      "impact": "Prevent future data quality issues",
+      "effort": "MEDIUM"
+    },
+    {
+      "priority": 4,
+      "category": "Documentation",
+      "action": "Document accounting conventions",
+      "details": "Create clear documentation on how refunds, chargebacks, and adjustments should be recorded",
+      "impact": "Improve data consistency",
+      "effort": "LOW"
+    }
+  ],
+  "confidence_assessment": {
+    "overall_data_confidence": 50.0,
+    "validation_scores": {
+      "overall": 0.5,
+      "gp_formula": 0.98,
+      "component_summation": 1.0,
+      "hierarchy_rollups": 1.0,
+      "mathematical_impossibilities": 0.5,
+      "negative_revenues": 0,
+      "percentages_ratios": 1.0
+    },
+    "ready_for_analysis": "CONDITIONAL",
+    "conditions": [
+      "Address subscription negative value classification",
+      "Document and approve handling of edge cases",
+      "Confirm business logic for refunds and adjustments"
+    ],
+    "risk_level": "MEDIUM",
+    "risk_mitigation": "Run analysis with and without negative subscription values to assess impact"
+  }
+}

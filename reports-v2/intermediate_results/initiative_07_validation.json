@@ -1,0 +1,291 @@
+{
+  "validation_timestamp": "2025-08-29T23:04:59.960522",
+  "data_validation": {
+    "total_records": 4428,
+    "date_range": {
+      "start": "2024-04-24",
+      "end": "2024-07-23",
+      "unique_dates": 91,
+      "expected_dates": 91
+    },
+    "revenue_distribution": {
+      "min_amount": -0.2548562964,
+      "max_amount": 146.03,
+      "negative_transactions": 1,
+      "zero_transactions": 0,
+      "positive_transactions": 4427,
+      "negative_pct": 0.022583559168925023
+    },
+    "country_coverage": {
+      "unique_countries": 48,
+      "top_5_countries": {
+        "United Kingdom": 993,
+        "Romania": 488,
+        "Poland": 446,
+        "Ireland": 423,
+        "France": 232
+      }
+    },
+    "plan_coverage": {
+      "unique_plans": 9,
+      "plan_distribution": {
+        "STANDARD": 3021,
+        "PREMIUM": 648,
+        "METAL": 473,
+        "PLUS": 162,
+        "ULTRA": 65,
+        "COMPANY_BASIC": 26,
+        "COMPANY_GROW": 24,
+        "COMPANY_SCALE": 5,
+        "COMPANY_CUSTOM": 3
+      }
+    },
+    "data_quality_issues": {
+      "missing_dates": 91,
+      "missing_date_list": [
+        "2024-04-24",
+        "2024-04-25",
+        "2024-04-26",
+        "2024-04-27",
+        "2024-04-28",
+        "2024-04-29",
+        "2024-04-30",
+        "2024-05-01",
+        "2024-05-02",
+        "2024-05-03"
+      ]
+    }
+  },
+  "country_analysis": [
+    {
+      "country": "United Kingdom",
+      "total_transactions": 993,
+      "before_avg_fee": 1.2347133333333333,
+      "after_avg_fee": 0.9916021739130435,
+      "fee_change_pct": -19.68968446821312,
+      "fee_change_significant": "False",
+      "fee_p_value": 0.7004602807608293,
+      "before_avg_volume": 10.777777777777779,
+      "after_avg_volume": 11.043478260869565,
+      "volume_change_pct": 2.4652622142536837,
+      "volume_change_significant": "False",
+      "volume_p_value": 0.7484928598463864
+    },
+    {
+      "country": "Romania",
+      "total_transactions": 488,
+      "before_avg_fee": 0.5508311111111113,
+      "after_avg_fee": 0.5088977777777777,
+      "fee_change_pct": -7.612738730161338,
+      "fee_change_significant": "False",
+      "fee_p_value": 0.8494474142709671,
+      "before_avg_volume": 5.844444444444444,
+      "after_avg_volume": 5.0,
+      "volume_change_pct": -14.448669201520909,
+      "volume_change_significant": "False",
+      "volume_p_value": 0.11844079925429225
+    },
+    {
+      "country": "Poland",
+      "total_transactions": 446,
+      "before_avg_fee": 0.4599488888888889,
+      "after_avg_fee": 0.5774222222222222,
+      "fee_change_pct": 25.540518994864147,
+      "fee_change_significant": "False",
+      "fee_p_value": 0.24090975958926755,
+      "before_avg_volume": 4.955555555555556,
+      "after_avg_volume": 4.955555555555556,
+      "volume_change_pct": 0.0,
+      "volume_change_significant": "False",
+      "volume_p_value": 1.0
+    },
+    {
+      "country": "Ireland",
+      "total_transactions": 423,
+      "before_avg_fee": 0.4867581395348836,
+      "after_avg_fee": 0.5772363636363637,
+      "fee_change_pct": 18.58792216354831,
+      "fee_change_significant": "False",
+      "fee_p_value": 0.4812144270049018,
+      "before_avg_volume": 4.976744186046512,
+      "after_avg_volume": 4.75,
+      "volume_change_pct": -4.556074766355139,
+      "volume_change_significant": "False",
+      "volume_p_value": 0.6558723534172635
+    },
+    {
+      "country": "France",
+      "total_transactions": 232,
+      "before_avg_fee": 0.2307175,
+      "after_avg_fee": 0.7072600000000001,
+      "fee_change_pct": 206.54805118814136,
+      "fee_change_significant": "True",
+      "fee_p_value": 0.0445765861757618,
+      "before_avg_volume": 3.05,
+      "after_avg_volume": 2.75,
+      "volume_change_pct": -9.836065573770487,
+      "volume_change_significant": "False",
+      "volume_p_value": 0.4553310114778092
+    },
+    {
+      "country": "Hungary",
+      "total_transactions": 207,
+      "before_avg_fee": 0.4216157894736842,
+      "after_avg_fee": 0.6457871794871795,
+      "fee_change_pct": 53.16959080050944,
+      "fee_change_significant": "False",
+      "fee_p_value": 0.2960011914867441,
+      "before_avg_volume": 2.6578947368421053,
+      "after_avg_volume": 2.717948717948718,
+      "volume_change_pct": 2.259456714902262,
+      "volume_change_significant": "False",
+      "volume_p_value": 0.8670347320771985
+    },
+    {
+      "country": "Germany",
+      "total_transactions": 205,
+      "before_avg_fee": 1.5547075000000001,
+      "after_avg_fee": 0.7188100000000002,
+      "fee_change_pct": -53.76557969907522,
+      "fee_change_significant": "False",
+      "fee_p_value": 0.32849021111939114,
+      "before_avg_volume": 2.475,
+      "after_avg_volume": 2.65,
+      "volume_change_pct": 7.070707070707064,
+      "volume_change_significant": "False",
+      "volume_p_value": 0.5754925296272704
+    },
+    {
+      "country": "Switzerland",
+      "total_transactions": 151,
+      "before_avg_fee": 0.5702485714285714,
+      "after_avg_fee": 0.6469527777777778,
+      "fee_change_pct": 13.451012451824134,
+      "fee_change_significant": "False",
+      "fee_p_value": 0.7736539960059996,
+      "before_avg_volume": 2.342857142857143,
+      "after_avg_volume": 1.9166666666666667,
+      "volume_change_pct": -18.191056910569106,
+      "volume_change_significant": "False",
+      "volume_p_value": 0.14554257461650305
+    },
+    {
+      "country": "Spain",
+      "total_transactions": 126,
+      "before_avg_fee": 0.5784914285714285,
+      "after_avg_fee": 0.6318057142857143,
+      "fee_change_pct": 9.216089138251222,
+      "fee_change_significant": "False",
+      "fee_p_value": 0.8989382172457896,
+      "before_avg_volume": 1.6857142857142857,
+      "after_avg_volume": 1.9142857142857144,
+      "volume_change_pct": 13.55932203389831,
+      "volume_change_significant": "False",
+      "volume_p_value": 0.33624257154389336
+    },
+    {
+      "country": "Italy",
+      "total_transactions": 105,
+      "before_avg_fee": 0.2872,
+      "after_avg_fee": 0.22457741935483871,
+      "fee_change_pct": -21.804519723245576,
+      "fee_change_significant": "False",
+      "fee_p_value": 0.5511139603026243,
+      "before_avg_volume": 1.5666666666666667,
+      "after_avg_volume": 1.8709677419354838,
+      "volume_change_pct": 19.423472889498967,
+      "volume_change_significant": "False",
+      "volume_p_value": 0.22272626218860272
+    }
+  ],
+  "user_plan_analysis": [
+    {
+      "user_plan": "STANDARD",
+      "total_transactions": 3021,
+      "before_avg_fee": 0.5303577777777778,
+      "after_avg_fee": 0.5103108695652174,
+      "fee_change_pct": -3.779883892069577,
+      "fee_change_significant": "False",
+      "fee_p_value": 0.7397448715103048
+    },
+    {
+      "user_plan": "PREMIUM",
+      "total_transactions": 648,
+      "before_avg_fee": 0.6491888888888888,
+      "after_avg_fee": 0.5338911111111111,
+      "fee_change_pct": -17.760282061375726,
+      "fee_change_significant": "False",
+      "fee_p_value": 0.3770923176644353
+    },
+    {
+      "user_plan": "METAL",
+      "total_transactions": 473,
+      "before_avg_fee": 1.1626244444444445,
+      "after_avg_fee": 0.5398326086956523,
+      "fee_change_pct": -53.567756873234394,
+      "fee_change_significant": "True",
+      "fee_p_value": 0.04688199439784617
+    },
+    {
+      "user_plan": "PLUS",
+      "total_transactions": 162,
+      "before_avg_fee": 0.4829,
+      "after_avg_fee": 0.5781000000000001,
+      "fee_change_pct": 19.714226547939546,
+      "fee_change_significant": "False",
+      "fee_p_value": 0.7591524899664022
+    },
+    {
+      "user_plan": "ULTRA",
+      "total_transactions": 65,
+      "before_avg_fee": 0.607544,
+      "after_avg_fee": 1.284392,
+      "fee_change_pct": 111.40723964025652,
+      "fee_change_significant": "False",
+      "fee_p_value": 0.2778274279464484
+    }
+  ],
+  "fee_structure_analysis": {
+    "midpoint_date": "2024-06-07",
+    "before_period": {
+      "start_date": "2024-04-24",
+      "end_date": "2024-06-07",
+      "transactions": 2214,
+      "total_revenue": 1565.9861211723,
+      "avg_fee": 0.7073108045042006,
+      "median_fee": 0.1878752303,
+      "fee_std": 3.5956264357455407,
+      "zero_fee_pct": 0.0
+    },
+    "after_period": {
+      "start_date": "2024-06-08",
+      "end_date": "2024-07-23",
+      "transactions": 2214,
+      "total_revenue": 1367.8257056891998,
+      "avg_fee": 0.6178074551441733,
+      "median_fee": 0.18344014165,
+      "fee_std": 3.5611857098459323,
+      "zero_fee_pct": 0.045167118337850046
+    },
+    "statistical_tests": {
+      "ttest_statistic": 0.832182247879671,
+      "ttest_p_value": 0.40535097986716695,
+      "ttest_significant": "False",
+      "mannwhitney_statistic": 2475047.0,
+      "mannwhitney_p_value": 0.5702107806340454,
+      "mannwhitney_significant": "False"
+    },
+    "impact_assessment": {
+      "avg_fee_change_pct": -12.65403395368262,
+      "revenue_impact_gbp": -198.1604154831003,
+      "statistically_significant": "False",
+      "practically_significant": true
+    }
+  },
+  "validation_conclusions": {
+    "significant_country_changes": 1,
+    "significant_plan_changes": 1,
+    "overall_fee_change_significant": "False",
+    "data_quality_score": "Medium"
+  }
+}

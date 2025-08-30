@@ -1,7 +1,7 @@
-# Custom Claude Code Commands
+# Custom AI Hive® Commands
 
 ## Overview
-This directory contains custom slash commands for Claude Code, designed to streamline financial analysis workflows and general development tasks. Commands follow SOLID, KISS, DRY, and YAGNI principles.
+This directory contains custom slash commands for AI Hive®, designed to streamline financial analysis workflows and general development tasks. Commands follow SOLID, KISS, DRY, and YAGNI principles.
 
 ## Command Structure
 Commands are organized into logical subdirectories:

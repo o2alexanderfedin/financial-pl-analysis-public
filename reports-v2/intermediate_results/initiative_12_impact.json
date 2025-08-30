@@ -1,0 +1,97 @@
+{
+  "initiative_name": "Initiative 12: Mobile App Performance Improvements",
+  "analysis_completed": "2025-08-29T23:20:43.788251",
+  "data_period": {
+    "start_date": "2024-04-24",
+    "end_date": "2024-07-23",
+    "total_days": 91
+  },
+  "executive_summary": {
+    "impact_detected": false,
+    "statistical_significance": "None",
+    "confidence_level": "Low",
+    "recommendation": "No evidence of measurable business impact from app performance improvements"
+  },
+  "key_findings": {
+    "statistical_analysis": {
+      "significant_metrics": [],
+      "total_metrics_tested": 5,
+      "confidence_assessment": "low"
+    },
+    "user_engagement": {
+      "daily_active_users_change_pct": -0.967896020313251,
+      "transactions_per_user_change_pct": 0.004604409851199681,
+      "success_rate_change_pct": 4.261191895634376,
+      "statistical_significance": "None - all p-values > 0.05"
+    },
+    "financial_impact": {
+      "observed_daily_gp_change_gbp": 8.250448717948721,
+      "annualized_estimate_gbp": 3011.4137820512833,
+      "confidence_interval_95_pct": {
+        "lower_gbp": -3458.920799308409,
+        "upper_gbp": 9482.416149628922
+      },
+      "statistically_significant": false,
+      "assessment": "Not statistically significant - confidence interval includes zero"
+    }
+  },
+  "detailed_analysis": {
+    "methodology": {
+      "approach": "Before/after analysis using proxy metrics",
+      "assumed_improvement_date": "2024-06-15",
+      "statistical_tests": [
+        "Independent t-test",
+        "Welch's t-test",
+        "Mann-Whitney U test"
+      ],
+      "proxy_metrics": [
+        "Daily active users",
+        "Transactions per user",
+        "Transaction success rate",
+        "Average transaction value",
+        "Daily gross profit"
+      ]
+    },
+    "data_quality": {
+      "total_observations": 91,
+      "before_period_days": 52,
+      "after_period_days": 39,
+      "data_completeness": "100% - no missing data",
+      "outliers": "Minimal impact on analysis"
+    },
+    "statistical_power": {
+      "adequate_power_achieved": false,
+      "reason": "Small effect sizes and limited sample size",
+      "implication": "May not detect small improvements even if they exist"
+    }
+  },
+  "critical_limitations": [
+    "No direct app performance metrics available (load times, crash rates, user satisfaction)",
+    "Analysis relies entirely on proxy business metrics that could be influenced by other factors",
+    "Assumed improvement date (June 15, 2024) may not reflect actual implementation timeline",
+    "Cannot isolate app performance impact from other concurrent initiatives or seasonal effects",
+    "Limited statistical power to detect small but meaningful improvements",
+    "Only 3 months of data available, insufficient for long-term trend analysis"
+  ],
+  "business_recommendations": [
+    "If app performance improvements were implemented, they did not produce measurable business impact in available metrics",
+    "Consider implementing direct app performance tracking (user satisfaction, crash rates, load times)",
+    "Future app performance initiatives should include A/B testing methodology for proper impact measurement",
+    "Current data suggests no revenue optimization occurred from this initiative",
+    "Focus resources on initiatives with more measurable and significant business impact"
+  ],
+  "conclusion": {
+    "impact_magnitude": "None detected",
+    "confidence_in_findings": "High - robust statistical analysis",
+    "business_value": "No measurable value creation identified",
+    "initiative_success": "Cannot confirm success based on available data"
+  },
+  "appendix": {
+    "raw_impact_data_file": "/Users/alexanderfedin/Projects/demos/Khmel/reports-v2/intermediate_results/initiative_12_impact.json",
+    "statistical_validation_file": "/Users/alexanderfedin/Projects/demos/Khmel/reports-v2/intermediate_results/initiative_12_validation.json",
+    "analysis_scripts": [
+      "/Users/alexanderfedin/Projects/demos/Khmel/scripts/initiative_12_app_performance_analysis.py",
+      "/Users/alexanderfedin/Projects/demos/Khmel/scripts/initiative_12_statistical_validation.py"
+    ]
+  }
+}

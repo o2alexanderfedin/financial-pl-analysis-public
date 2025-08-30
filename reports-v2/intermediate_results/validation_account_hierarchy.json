@@ -1,0 +1,4871 @@
+{
+  "validation_timestamp": "2025-08-29T21:57:28.257729",
+  "summary": {
+    "total_hierarchies": 96,
+    "total_accounts": 96,
+    "consistency_issues": 42,
+    "orphaned_accounts": 0,
+    "fee_accounts": 21,
+    "charge_accounts": 29,
+    "fee_charge_issues": 1
+  },
+  "hierarchy_trees": {
+    "Revolut Business": {
+      "Bank Payments": {
+        "Partner Charges": [
+          "Partner: Alpha",
+          "Partner: Beta",
+          "Partner: Delta",
+          "Partner: Gamma",
+          "Partner: Psi",
+          "Partner: Theta",
+          "Partner: Zeta"
+        ],
+        "Transfer Fees": [
+          "-"
+        ]
+      },
+      "Card Payments": {
+        "ATM": [
+          "Fair Usage Fees",
+          "Interchange Fees",
+          "Partner: Fire",
+          "Partner: Ice"
+        ],
+        "Interchange Fees": [
+          "Partner: Fire",
+          "Partner: Ice"
+        ],
+        "POS Charges": [
+          "Partner: Fire",
+          "Partner: Ice"
+        ],
+        "Top-ups": [
+          "Partner: Fire",
+          "Partner: Ice",
+          "Top-Up Surcharge Fee"
+        ]
+      },
+      "FX": {
+        "FX Fees": [
+          "Fiat"
+        ],
+        "FX Mark-up": [
+          "Fiat"
+        ],
+        "FX Spread": [
+          "Fiat"
+        ]
+      },
+      "Merchant Acquiring": {
+        "Offline": [
+          "Card Scheme Charges",
+          "Transaction Fees"
+        ],
+        "Online": [
+          "Card Scheme Charges",
+          "Interchange Charges",
+          "Transaction Fees"
+        ]
+      },
+      "Other": {
+        "Expense Services": [
+          "Other"
+        ],
+        "Onboarding": [
+          "Card Production & Delivery Charges",
+          "Screening Charges"
+        ],
+        "SMS Costs": [
+          "Auth Verification"
+        ]
+      },
+      "Subscriptions": {
+        "Enterprise": [
+          "-"
+        ],
+        "Freelance": [
+          "-"
+        ],
+        "Grow": [
+          "-"
+        ],
+        "Scale": [
+          "-"
+        ]
+      },
+      "Treasury Services": {
+        "Savings": [
+          "Instant Access",
+          "Money Market Funds"
+        ]
+      }
+    },
+    "Revolut Retail": {
+      "Bank Payments": {
+        "Partner Charges": [
+          "Partner: Alpha",
+          "Partner: Beta",
+          "Partner: Circle",
+          "Partner: Cross",
+          "Partner: Delta",
+          "Partner: Gamma",
+          "Partner: Psi",
+          "Partner: Square",
+          "Partner: Star",
+          "Partner: Theta",
+          "Partner: Triangle",
+          "Partner: Zeta"
+        ],
+        "Transfer Fees": [
+          "-"
+        ]
+      },
+      "Card Payments": {
+        "ATM": [
+          "Fair Usage Fee",
+          "Interchange Fee",
+          "Partner: Fire",
+          "Partner: Ice"
+        ],
+        "Interchange Fees": [
+          "Partner: Fire",
+          "Partner: Ice"
+        ],
+        "Top-ups": [
+          "Partner: Fire",
+          "Partner: Ice",
+          "Partner: Rock"
+        ]
+      },
+      "Credit": {
+        "Buy Now Pay Later": [
+          "Interchange Fees",
+          "Interest",
+          "Provisions"
+        ],
+        "Credit Cards": [
+          "Interchange Fees",
+          "Interest",
+          "Provisions"
+        ],
+        "Loans": [
+          "Interest",
+          "Provisions"
+        ]
+      },
+      "FX": {
+        "FX Fees": [
+          "Fiat"
+        ],
+        "FX Mark-up": [
+          "Fiat"
+        ],
+        "FX Spread": [
+          "Commodities",
+          "Fiat"
+        ]
+      },
+      "Lifestyle": {
+        "RevPoints": [
+          "Points Purchases"
+        ],
+        "Shopping Rewards": [
+          "Ads",
+          "Commissions"
+        ],
+        "Travel": [
+          "Lounge Key",
+          "Stays",
+          "eSIMs"
+        ]
+      },
+      "Other": {
+        "Onboarding": [
+          "Card Production & Delivery Charges",
+          "Screening Charges",
+          "Vending Machine Rewards"
+        ],
+        "SMS Costs": [
+          "-"
+        ]
+      },
+      "Savings": {
+        "Instant Access": [
+          "On-balance",
+          "Partner"
+        ],
+        "Money Market Funds": [
+          "Partner"
+        ]
+      },
+      "Subscriptions": {
+        "Any Cause Cancellation Insurance": [
+          "-"
+        ],
+        "Everyday Protection Insurance": [
+          "-"
+        ],
+        "Group Travel Insurance Policy": [
+          "Partner: Apple Red",
+          "Partner: Matt Black",
+          "Partner: Monochrome"
+        ],
+        "Plan Fees": [
+          "Metal",
+          "Plus",
+          "Premium",
+          "Ultra"
+        ]
+      }
+    },
+    "Treasury": {
+      "Interest Income": {
+        "Cash at Banks": [
+          "-"
+        ],
+        "Other Financial Assets": [
+          "-"
+        ]
+      },
+      "Market Making PnL": {
+        "Other Financial Assets": [
+          "-"
+        ]
+      }
+    }
+  },
+  "consistency_issues": [
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Partner: Fire",
+      "mapped_to": [
+        "ATM",
+        "Interchange Fees"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Partner: Ice",
+      "mapped_to": [
+        "ATM",
+        "Interchange Fees"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Partner: Fire",
+      "mapped_to": [
+        "Interchange Fees",
+        "POS Charges"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Partner: Ice",
+      "mapped_to": [
+        "Interchange Fees",
+        "POS Charges"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Partner: Fire",
+      "mapped_to": [
+        "POS Charges",
+        "Top-ups"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Partner: Ice",
+      "mapped_to": [
+        "POS Charges",
+        "Top-ups"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Fiat",
+      "mapped_to": [
+        "FX Fees",
+        "FX Mark-up"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Fiat",
+      "mapped_to": [
+        "FX Mark-up",
+        "FX Spread"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Card Scheme Charges",
+      "mapped_to": [
+        "Offline",
+        "Online"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Transaction Fees",
+      "mapped_to": [
+        "Offline",
+        "Online"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "-",
+      "mapped_to": [
+        "Transfer Fees",
+        "Enterprise"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "-",
+      "mapped_to": [
+        "Enterprise",
+        "Freelance"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "-",
+      "mapped_to": [
+        "Freelance",
+        "Grow"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "-",
+      "mapped_to": [
+        "Grow",
+        "Scale"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L2_to_L1",
+      "account": "Bank Payments",
+      "mapped_to": [
+        "Revolut Business",
+        "Revolut Retail"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "-",
+      "mapped_to": [
+        "Scale",
+        "Transfer Fees"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L2_to_L1",
+      "account": "Card Payments",
+      "mapped_to": [
+        "Revolut Business",
+        "Revolut Retail"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Partner: Fire",
+      "mapped_to": [
+        "Top-ups",
+        "ATM"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Partner: Ice",
+      "mapped_to": [
+        "Top-ups",
+        "ATM"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Partner: Fire",
+      "mapped_to": [
+        "ATM",
+        "Interchange Fees"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Partner: Ice",
+      "mapped_to": [
+        "ATM",
+        "Interchange Fees"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Partner: Fire",
+      "mapped_to": [
+        "Interchange Fees",
+        "Top-ups"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Partner: Ice",
+      "mapped_to": [
+        "Interchange Fees",
+        "Top-ups"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Interchange Fees",
+      "mapped_to": [
+        "ATM",
+        "Buy Now Pay Later"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Interchange Fees",
+      "mapped_to": [
+        "Buy Now Pay Later",
+        "Credit Cards"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Interest",
+      "mapped_to": [
+        "Buy Now Pay Later",
+        "Credit Cards"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Provisions",
+      "mapped_to": [
+        "Buy Now Pay Later",
+        "Credit Cards"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Interest",
+      "mapped_to": [
+        "Credit Cards",
+        "Loans"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Provisions",
+      "mapped_to": [
+        "Credit Cards",
+        "Loans"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L2_to_L1",
+      "account": "FX",
+      "mapped_to": [
+        "Revolut Business",
+        "Revolut Retail"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Fiat",
+      "mapped_to": [
+        "FX Spread",
+        "FX Fees"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Fiat",
+      "mapped_to": [
+        "FX Fees",
+        "FX Mark-up"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Fiat",
+      "mapped_to": [
+        "FX Mark-up",
+        "FX Spread"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L2_to_L1",
+      "account": "Other",
+      "mapped_to": [
+        "Revolut Business",
+        "Revolut Retail"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "-",
+      "mapped_to": [
+        "Transfer Fees",
+        "SMS Costs"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "Partner",
+      "mapped_to": [
+        "Instant Access",
+        "Money Market Funds"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L2_to_L1",
+      "account": "Subscriptions",
+      "mapped_to": [
+        "Revolut Business",
+        "Revolut Retail"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "-",
+      "mapped_to": [
+        "SMS Costs",
+        "Any Cause Cancellation Insurance"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "-",
+      "mapped_to": [
+        "Any Cause Cancellation Insurance",
+        "Everyday Protection Insurance"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "-",
+      "mapped_to": [
+        "Everyday Protection Insurance",
+        "Cash at Banks"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L4_to_L3",
+      "account": "-",
+      "mapped_to": [
+        "Cash at Banks",
+        "Other Financial Assets"
+      ]
+    },
+    {
+      "type": "inconsistent_mapping",
+      "level": "L3_to_L2",
+      "account": "Other Financial Assets",
+      "mapped_to": [
+        "Interest Income",
+        "Market Making PnL"
+      ]
+    }
+  ],
+  "orphaned_accounts": [],
+  "business_split": {
+    "Business": [
+      {
+        "account_l1": "Revolut Business",
+        "l2_count": 7,
+        "l3_count": 19,
+        "l4_count": 23,
+        "record_count": 902,
+        "total_amount": 1328.0428677783
+      }
+    ],
+    "Retail": [
+      {
+        "account_l1": "Revolut Retail",
+        "l2_count": 8,
+        "l3_count": 22,
+        "l4_count": 41,
+        "record_count": 115570,
+        "total_amount": 3513.9654507326
+      }
+    ],
+    "Treasury": [
+      {
+        "account_l1": "Treasury",
+        "l2_count": 2,
+        "l3_count": 2,
+        "l4_count": 1,
+        "record_count": 79715,
+        "total_amount": 3501.8808072618
+      }
+    ]
+  },
+  "naming_patterns": {
+    "fee_accounts": [
+      {
+        "level": "L3",
+        "account": "Transfer Fees",
+        "hierarchy": [
+          "Revolut Business",
+          "Bank Payments",
+          "Transfer Fees",
+          "-"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Fair Usage Fees",
+        "hierarchy": [
+          "Revolut Business",
+          "Card Payments",
+          "ATM",
+          "Fair Usage Fees"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Interchange Fees",
+        "hierarchy": [
+          "Revolut Business",
+          "Card Payments",
+          "ATM",
+          "Interchange Fees"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Interchange Fees",
+        "hierarchy": [
+          "Revolut Business",
+          "Card Payments",
+          "Interchange Fees",
+          "Partner: Fire"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Interchange Fees",
+        "hierarchy": [
+          "Revolut Business",
+          "Card Payments",
+          "Interchange Fees",
+          "Partner: Ice"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Top-Up Surcharge Fee",
+        "hierarchy": [
+          "Revolut Business",
+          "Card Payments",
+          "Top-ups",
+          "Top-Up Surcharge Fee"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "FX Fees",
+        "hierarchy": [
+          "Revolut Business",
+          "FX",
+          "FX Fees",
+          "Fiat"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Transaction Fees",
+        "hierarchy": [
+          "Revolut Business",
+          "Merchant Acquiring",
+          "Offline",
+          "Transaction Fees"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Transaction Fees",
+        "hierarchy": [
+          "Revolut Business",
+          "Merchant Acquiring",
+          "Online",
+          "Transaction Fees"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Transfer Fees",
+        "hierarchy": [
+          "Revolut Retail",
+          "Bank Payments",
+          "Transfer Fees",
+          "-"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Fair Usage Fee",
+        "hierarchy": [
+          "Revolut Retail",
+          "Card Payments",
+          "ATM",
+          "Fair Usage Fee"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Interchange Fee",
+        "hierarchy": [
+          "Revolut Retail",
+          "Card Payments",
+          "ATM",
+          "Interchange Fee"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Interchange Fees",
+        "hierarchy": [
+          "Revolut Retail",
+          "Card Payments",
+          "Interchange Fees",
+          "Partner: Fire"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Interchange Fees",
+        "hierarchy": [
+          "Revolut Retail",
+          "Card Payments",
+          "Interchange Fees",
+          "Partner: Ice"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Interchange Fees",
+        "hierarchy": [
+          "Revolut Retail",
+          "Credit",
+          "Buy Now Pay Later",
+          "Interchange Fees"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Interchange Fees",
+        "hierarchy": [
+          "Revolut Retail",
+          "Credit",
+          "Credit Cards",
+          "Interchange Fees"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "FX Fees",
+        "hierarchy": [
+          "Revolut Retail",
+          "FX",
+          "FX Fees",
+          "Fiat"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Plan Fees",
+        "hierarchy": [
+          "Revolut Retail",
+          "Subscriptions",
+          "Plan Fees",
+          "Metal"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Plan Fees",
+        "hierarchy": [
+          "Revolut Retail",
+          "Subscriptions",
+          "Plan Fees",
+          "Plus"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Plan Fees",
+        "hierarchy": [
+          "Revolut Retail",
+          "Subscriptions",
+          "Plan Fees",
+          "Premium"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Plan Fees",
+        "hierarchy": [
+          "Revolut Retail",
+          "Subscriptions",
+          "Plan Fees",
+          "Ultra"
+        ]
+      }
+    ],
+    "charge_accounts": [
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Business",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Alpha"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Business",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Beta"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Business",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Delta"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Business",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Gamma"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Business",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Psi"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Business",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Theta"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Business",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Zeta"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "POS Charges",
+        "hierarchy": [
+          "Revolut Business",
+          "Card Payments",
+          "POS Charges",
+          "Partner: Fire"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "POS Charges",
+        "hierarchy": [
+          "Revolut Business",
+          "Card Payments",
+          "POS Charges",
+          "Partner: Ice"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Top-Up Surcharge Fee",
+        "hierarchy": [
+          "Revolut Business",
+          "Card Payments",
+          "Top-ups",
+          "Top-Up Surcharge Fee"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Card Scheme Charges",
+        "hierarchy": [
+          "Revolut Business",
+          "Merchant Acquiring",
+          "Offline",
+          "Card Scheme Charges"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Card Scheme Charges",
+        "hierarchy": [
+          "Revolut Business",
+          "Merchant Acquiring",
+          "Online",
+          "Card Scheme Charges"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Interchange Charges",
+        "hierarchy": [
+          "Revolut Business",
+          "Merchant Acquiring",
+          "Online",
+          "Interchange Charges"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Card Production & Delivery Charges",
+        "hierarchy": [
+          "Revolut Business",
+          "Other",
+          "Onboarding",
+          "Card Production & Delivery Charges"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Screening Charges",
+        "hierarchy": [
+          "Revolut Business",
+          "Other",
+          "Onboarding",
+          "Screening Charges"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Retail",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Alpha"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Retail",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Beta"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Retail",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Circle"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Retail",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Cross"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Retail",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Delta"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Retail",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Gamma"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Retail",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Psi"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Retail",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Square"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Retail",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Star"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Retail",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Theta"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Retail",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Triangle"
+        ]
+      },
+      {
+        "level": "L3",
+        "account": "Partner Charges",
+        "hierarchy": [
+          "Revolut Retail",
+          "Bank Payments",
+          "Partner Charges",
+          "Partner: Zeta"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Card Production & Delivery Charges",
+        "hierarchy": [
+          "Revolut Retail",
+          "Other",
+          "Onboarding",
+          "Card Production & Delivery Charges"
+        ]
+      },
+      {
+        "level": "L4",
+        "account": "Screening Charges",
+        "hierarchy": [
+          "Revolut Retail",
+          "Other",
+          "Onboarding",
+          "Screening Charges"
+        ]
+      }
+    ],
+    "naming_issues": []
+  },
+  "fee_charge_validation": {
+    "fees": [
+      {
+        "account_type": "fee",
+        "account_l4": "Partner: Ice",
+        "account_l3": "Interchange Fees",
+        "account_l2": "Card Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": 2158.721248772,
+        "avg_amount": 0.05439777363098478,
+        "record_count": 39684,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Partner: Fire",
+        "account_l3": "Interchange Fees",
+        "account_l2": "Card Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": 1934.9170040612,
+        "avg_amount": 0.197420365683216,
+        "record_count": 9801,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Metal",
+        "account_l3": "Plan Fees",
+        "account_l2": "Subscriptions",
+        "account_l1": "Revolut Retail",
+        "total_amount": 1028.1890863872,
+        "avg_amount": 0.4426126071404219,
+        "record_count": 2323,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Premium",
+        "account_l3": "Plan Fees",
+        "account_l2": "Subscriptions",
+        "account_l1": "Revolut Retail",
+        "total_amount": 825.3361656514,
+        "avg_amount": 0.2938184996978996,
+        "record_count": 2809,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "-",
+        "account_l3": "Transfer Fees",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": 765.8265087796,
+        "avg_amount": 0.7123967523531163,
+        "record_count": 1075,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Fiat",
+        "account_l3": "FX Fees",
+        "account_l2": "FX",
+        "account_l1": "Revolut Retail",
+        "total_amount": 459.0366268309,
+        "avg_amount": 2.0401627859151112,
+        "record_count": 225,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Fair Usage Fee",
+        "account_l3": "ATM",
+        "account_l2": "Card Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": 383.1669391637,
+        "avg_amount": 3.4211333853901786,
+        "record_count": 112,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Partner: Ice",
+        "account_l3": "Interchange Fees",
+        "account_l2": "Card Payments",
+        "account_l1": "Revolut Business",
+        "total_amount": 346.0071196291,
+        "avg_amount": 4.32508899536375,
+        "record_count": 80,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Fiat",
+        "account_l3": "FX Fees",
+        "account_l2": "FX",
+        "account_l1": "Revolut Business",
+        "total_amount": 319.4052855756,
+        "avg_amount": 63.88105711512,
+        "record_count": 5,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Ultra",
+        "account_l3": "Plan Fees",
+        "account_l2": "Subscriptions",
+        "account_l1": "Revolut Retail",
+        "total_amount": 235.3067641298,
+        "avg_amount": 1.125869684831579,
+        "record_count": 209,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Interchange Fee",
+        "account_l3": "ATM",
+        "account_l2": "Card Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": 211.6215814198,
+        "avg_amount": 0.5643242171194667,
+        "record_count": 375,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Plus",
+        "account_l3": "Plan Fees",
+        "account_l2": "Subscriptions",
+        "account_l1": "Revolut Retail",
+        "total_amount": 179.8133009267,
+        "avg_amount": 0.12383836151976584,
+        "record_count": 1452,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Partner: Fire",
+        "account_l3": "Interchange Fees",
+        "account_l2": "Card Payments",
+        "account_l1": "Revolut Business",
+        "total_amount": 169.5290387108,
+        "avg_amount": 2.0674273013512194,
+        "record_count": 82,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "-",
+        "account_l3": "Transfer Fees",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Business",
+        "total_amount": 72.3941296448,
+        "avg_amount": 6.581284513163636,
+        "record_count": 11,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Top-Up Surcharge Fee",
+        "account_l3": "Top-ups",
+        "account_l2": "Card Payments",
+        "account_l1": "Revolut Business",
+        "total_amount": 40.0,
+        "avg_amount": 2.0,
+        "record_count": 20,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Transaction Fees",
+        "account_l3": "Online",
+        "account_l2": "Merchant Acquiring",
+        "account_l1": "Revolut Business",
+        "total_amount": 28.3639628779,
+        "avg_amount": 7.090990719475,
+        "record_count": 4,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Interchange Fees",
+        "account_l3": "Credit Cards",
+        "account_l2": "Credit",
+        "account_l1": "Revolut Retail",
+        "total_amount": 13.3296,
+        "avg_amount": 13.3296,
+        "record_count": 1,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Fair Usage Fees",
+        "account_l3": "ATM",
+        "account_l2": "Card Payments",
+        "account_l1": "Revolut Business",
+        "total_amount": 6.5301924901,
+        "avg_amount": 3.26509624505,
+        "record_count": 2,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Transaction Fees",
+        "account_l3": "Offline",
+        "account_l2": "Merchant Acquiring",
+        "account_l1": "Revolut Business",
+        "total_amount": 4.1007178443,
+        "avg_amount": 0.41007178443,
+        "record_count": 10,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Interchange Fees",
+        "account_l3": "ATM",
+        "account_l2": "Card Payments",
+        "account_l1": "Revolut Business",
+        "total_amount": 2.8347155214,
+        "avg_amount": 0.70867888035,
+        "record_count": 4,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "fee",
+        "account_l4": "Interchange Fees",
+        "account_l3": "Buy Now Pay Later",
+        "account_l2": "Credit",
+        "account_l1": "Revolut Retail",
+        "total_amount": 1.374995954,
+        "avg_amount": 0.17187449425,
+        "record_count": 8,
+        "validation_status": "OK"
+      }
+    ],
+    "charges": [
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Psi",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Business",
+        "total_amount": -0.0825023001,
+        "avg_amount": -0.020625575025,
+        "record_count": 4,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Beta",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Business",
+        "total_amount": -0.1162394548,
+        "avg_amount": -0.1162394548,
+        "record_count": 1,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Delta",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Business",
+        "total_amount": -0.124773805,
+        "avg_amount": -0.003669817794117647,
+        "record_count": 34,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Card Scheme Charges",
+        "account_l3": "Offline",
+        "account_l2": "Merchant Acquiring",
+        "account_l1": "Revolut Business",
+        "total_amount": -0.2107469417,
+        "avg_amount": -0.2107469417,
+        "record_count": 1,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Circle",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": -0.2870853741,
+        "avg_amount": -0.04784756235,
+        "record_count": 6,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Interchange Charges",
+        "account_l3": "Online",
+        "account_l2": "Merchant Acquiring",
+        "account_l1": "Revolut Business",
+        "total_amount": -1.2194291704,
+        "avg_amount": -0.6097145852,
+        "record_count": 2,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Theta",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Business",
+        "total_amount": -1.4,
+        "avg_amount": -0.23333333333333334,
+        "record_count": 6,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Triangle",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": -1.460913939,
+        "avg_amount": -0.0913071211875,
+        "record_count": 16,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Star",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": -1.8751110121,
+        "avg_amount": -0.12500740080666667,
+        "record_count": 15,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Zeta",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Business",
+        "total_amount": -1.89,
+        "avg_amount": -0.03705882352941176,
+        "record_count": 51,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Gamma",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Business",
+        "total_amount": -2.05,
+        "avg_amount": -1.025,
+        "record_count": 2,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Screening Charges",
+        "account_l3": "Onboarding",
+        "account_l2": "Other",
+        "account_l1": "Revolut Business",
+        "total_amount": -2.3778821527,
+        "avg_amount": -0.029356569786419755,
+        "record_count": 81,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Alpha",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Business",
+        "total_amount": -2.67,
+        "avg_amount": -1.335,
+        "record_count": 2,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Delta",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": -3.7433837816,
+        "avg_amount": -0.00315897365535865,
+        "record_count": 1185,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Fire",
+        "account_l3": "POS Charges",
+        "account_l2": "Card Payments",
+        "account_l1": "Revolut Business",
+        "total_amount": -4.5113429331,
+        "avg_amount": -0.21482585395714285,
+        "record_count": 21,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Beta",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": -7.3006604502,
+        "avg_amount": -0.4562912781375,
+        "record_count": 16,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Card Production & Delivery Charges",
+        "account_l3": "Onboarding",
+        "account_l2": "Other",
+        "account_l1": "Revolut Business",
+        "total_amount": -11.5594546159,
+        "avg_amount": -0.8256753297071429,
+        "record_count": 14,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Cross",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": -13.1972078045,
+        "avg_amount": -0.05216287669762846,
+        "record_count": 253,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Gamma",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": -13.52,
+        "avg_amount": -0.7952941176470588,
+        "record_count": 17,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Psi",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": -18.8473450035,
+        "avg_amount": -0.0976546373238342,
+        "record_count": 193,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Alpha",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": -20.74,
+        "avg_amount": -1.3826666666666667,
+        "record_count": 15,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Theta",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": -30.1,
+        "avg_amount": -1.204,
+        "record_count": 25,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Ice",
+        "account_l3": "POS Charges",
+        "account_l2": "Card Payments",
+        "account_l1": "Revolut Business",
+        "total_amount": -34.3681092302,
+        "avg_amount": -0.2527066855161765,
+        "record_count": 136,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Zeta",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": -40.56,
+        "avg_amount": -0.03683923705722071,
+        "record_count": 1101,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Partner: Square",
+        "account_l3": "Partner Charges",
+        "account_l2": "Bank Payments",
+        "account_l1": "Revolut Retail",
+        "total_amount": -53.9911183171,
+        "avg_amount": -1.1018595574918366,
+        "record_count": 49,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Screening Charges",
+        "account_l3": "Onboarding",
+        "account_l2": "Other",
+        "account_l1": "Revolut Retail",
+        "total_amount": -65.1624493124,
+        "avg_amount": -0.024152130953447,
+        "record_count": 2698,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Card Production & Delivery Charges",
+        "account_l3": "Onboarding",
+        "account_l2": "Other",
+        "account_l1": "Revolut Retail",
+        "total_amount": -369.1571376859,
+        "avg_amount": -1.2642367728969177,
+        "record_count": 292,
+        "validation_status": "OK"
+      },
+      {
+        "account_type": "charge",
+        "account_l4": "Card Scheme Charges",
+        "account_l3": "Online",
+        "account_l2": "Merchant Acquiring",
+        "account_l1": "Revolut Business",
+        "total_amount": 0.1075455991,
+        "avg_amount": 0.05377279955,
+        "record_count": 2,
+        "validation_status": "ISSUE: Charge with positive amount (should be cost)"
+      }
+    ],
+    "issues": [
+      {
+        "account_type": "charge",
+        "account_l4": "Card Scheme Charges",
+        "account_l3": "Online",
+        "account_l2": "Merchant Acquiring",
+        "account_l1": "Revolut Business",
+        "total_amount": 0.1075455991,
+        "avg_amount": 0.05377279955,
+        "record_count": 2,
+        "validation_status": "ISSUE: Charge with positive amount (should be cost)"
+      }
+    ]
+  },
+  "account_statistics": [
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Alpha"
+      ],
+      "record_count": 2,
+      "total_amount": -2.67,
+      "date_range": "2024-05-30 to 2024-07-16"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Beta"
+      ],
+      "record_count": 1,
+      "total_amount": -0.1162394548,
+      "date_range": "2024-07-19 to 2024-07-19"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Delta"
+      ],
+      "record_count": 34,
+      "total_amount": -0.124773805,
+      "date_range": "2024-04-26 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Gamma"
+      ],
+      "record_count": 2,
+      "total_amount": -2.05,
+      "date_range": "2024-07-18 to 2024-07-22"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Psi"
+      ],
+      "record_count": 4,
+      "total_amount": -0.0825023001,
+      "date_range": "2024-04-25 to 2024-06-18"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Theta"
+      ],
+      "record_count": 6,
+      "total_amount": -1.4,
+      "date_range": "2024-04-25 to 2024-07-08"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Zeta"
+      ],
+      "record_count": 51,
+      "total_amount": -1.89,
+      "date_range": "2024-04-26 to 2024-07-18"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Bank Payments",
+        "Transfer Fees",
+        "-"
+      ],
+      "record_count": 11,
+      "total_amount": 72.3941296448,
+      "date_range": "2024-04-26 to 2024-07-16"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Card Payments",
+        "ATM",
+        "Fair Usage Fees"
+      ],
+      "record_count": 2,
+      "total_amount": 6.5301924901,
+      "date_range": "2024-05-10 to 2024-06-02"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Card Payments",
+        "ATM",
+        "Interchange Fees"
+      ],
+      "record_count": 4,
+      "total_amount": 2.8347155214,
+      "date_range": "2024-04-25 to 2024-06-02"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Card Payments",
+        "ATM",
+        "Partner: Fire"
+      ],
+      "record_count": 4,
+      "total_amount": -0.7126316927,
+      "date_range": "2024-05-11 to 2024-06-26"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Card Payments",
+        "ATM",
+        "Partner: Ice"
+      ],
+      "record_count": 26,
+      "total_amount": -12.1622738136,
+      "date_range": "2024-04-25 to 2024-07-20"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Card Payments",
+        "Interchange Fees",
+        "Partner: Fire"
+      ],
+      "record_count": 82,
+      "total_amount": 169.5290387108,
+      "date_range": "2024-04-25 to 2024-07-21"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Card Payments",
+        "Interchange Fees",
+        "Partner: Ice"
+      ],
+      "record_count": 80,
+      "total_amount": 346.0071196291,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Card Payments",
+        "POS Charges",
+        "Partner: Fire"
+      ],
+      "record_count": 21,
+      "total_amount": -4.5113429331,
+      "date_range": "2024-05-05 to 2024-07-22"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Card Payments",
+        "POS Charges",
+        "Partner: Ice"
+      ],
+      "record_count": 136,
+      "total_amount": -34.3681092302,
+      "date_range": "2024-04-24 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Card Payments",
+        "Top-ups",
+        "Partner: Fire"
+      ],
+      "record_count": 5,
+      "total_amount": -0.6113967995,
+      "date_range": "2024-05-13 to 2024-07-16"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Card Payments",
+        "Top-ups",
+        "Partner: Ice"
+      ],
+      "record_count": 13,
+      "total_amount": -2.5830697768,
+      "date_range": "2024-04-26 to 2024-07-19"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Card Payments",
+        "Top-ups",
+        "Top-Up Surcharge Fee"
+      ],
+      "record_count": 20,
+      "total_amount": 40.0,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "FX",
+        "FX Fees",
+        "Fiat"
+      ],
+      "record_count": 5,
+      "total_amount": 319.4052855756,
+      "date_range": "2024-05-28 to 2024-07-04"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "FX",
+        "FX Mark-up",
+        "Fiat"
+      ],
+      "record_count": 8,
+      "total_amount": 16.8031491456,
+      "date_range": "2024-04-28 to 2024-07-22"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "FX",
+        "FX Spread",
+        "Fiat"
+      ],
+      "record_count": 24,
+      "total_amount": 0.4483284947,
+      "date_range": "2024-04-27 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Merchant Acquiring",
+        "Offline",
+        "Card Scheme Charges"
+      ],
+      "record_count": 1,
+      "total_amount": -0.2107469417,
+      "date_range": "2024-06-13 to 2024-06-13"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Merchant Acquiring",
+        "Offline",
+        "Transaction Fees"
+      ],
+      "record_count": 10,
+      "total_amount": 4.1007178443,
+      "date_range": "2024-04-25 to 2024-07-20"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Merchant Acquiring",
+        "Online",
+        "Card Scheme Charges"
+      ],
+      "record_count": 2,
+      "total_amount": 0.1075455991,
+      "date_range": "2024-05-23 to 2024-07-03"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Merchant Acquiring",
+        "Online",
+        "Interchange Charges"
+      ],
+      "record_count": 2,
+      "total_amount": -1.2194291704,
+      "date_range": "2024-07-11 to 2024-07-15"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Merchant Acquiring",
+        "Online",
+        "Transaction Fees"
+      ],
+      "record_count": 4,
+      "total_amount": 28.3639628779,
+      "date_range": "2024-06-03 to 2024-06-19"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Other",
+        "Expense Services",
+        "Other"
+      ],
+      "record_count": 2,
+      "total_amount": 8.2049737022,
+      "date_range": "2024-05-11 to 2024-07-11"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Other",
+        "Onboarding",
+        "Card Production & Delivery Charges"
+      ],
+      "record_count": 14,
+      "total_amount": -11.5594546159,
+      "date_range": "2024-04-26 to 2024-07-10"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Other",
+        "Onboarding",
+        "Screening Charges"
+      ],
+      "record_count": 81,
+      "total_amount": -2.3778821527,
+      "date_range": "2024-04-26 to 2024-07-22"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Other",
+        "SMS Costs",
+        "Auth Verification"
+      ],
+      "record_count": 30,
+      "total_amount": -2.38817,
+      "date_range": "2024-05-01 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Subscriptions",
+        "Enterprise",
+        "-"
+      ],
+      "record_count": 16,
+      "total_amount": 136.2899060599,
+      "date_range": "2024-04-25 to 2024-07-21"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Subscriptions",
+        "Freelance",
+        "-"
+      ],
+      "record_count": 11,
+      "total_amount": 3.3524623299,
+      "date_range": "2024-04-25 to 2024-07-10"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Subscriptions",
+        "Grow",
+        "-"
+      ],
+      "record_count": 148,
+      "total_amount": 146.4450006556,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Subscriptions",
+        "Scale",
+        "-"
+      ],
+      "record_count": 31,
+      "total_amount": 89.7871441406,
+      "date_range": "2024-04-25 to 2024-07-21"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Treasury Services",
+        "Savings",
+        "Instant Access"
+      ],
+      "record_count": 8,
+      "total_amount": 18.4750217945,
+      "date_range": "2024-04-26 to 2024-07-21"
+    },
+    {
+      "hierarchy": [
+        "Revolut Business",
+        "Treasury Services",
+        "Savings",
+        "Money Market Funds"
+      ],
+      "record_count": 1,
+      "total_amount": 0.0021962487,
+      "date_range": "2024-07-05 to 2024-07-05"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Alpha"
+      ],
+      "record_count": 15,
+      "total_amount": -20.74,
+      "date_range": "2024-05-15 to 2024-07-19"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Beta"
+      ],
+      "record_count": 16,
+      "total_amount": -7.3006604502,
+      "date_range": "2024-05-02 to 2024-07-15"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Circle"
+      ],
+      "record_count": 6,
+      "total_amount": -0.2870853741,
+      "date_range": "2024-05-12 to 2024-06-19"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Cross"
+      ],
+      "record_count": 253,
+      "total_amount": -13.1972078045,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Delta"
+      ],
+      "record_count": 1185,
+      "total_amount": -3.7433837816,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Gamma"
+      ],
+      "record_count": 17,
+      "total_amount": -13.52,
+      "date_range": "2024-04-26 to 2024-07-17"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Psi"
+      ],
+      "record_count": 193,
+      "total_amount": -18.8473450035,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Square"
+      ],
+      "record_count": 49,
+      "total_amount": -53.9911183171,
+      "date_range": "2024-04-26 to 2024-07-18"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Star"
+      ],
+      "record_count": 15,
+      "total_amount": -1.8751110121,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Theta"
+      ],
+      "record_count": 25,
+      "total_amount": -30.1,
+      "date_range": "2024-04-25 to 2024-07-19"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Triangle"
+      ],
+      "record_count": 16,
+      "total_amount": -1.460913939,
+      "date_range": "2024-04-26 to 2024-07-22"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Bank Payments",
+        "Partner Charges",
+        "Partner: Zeta"
+      ],
+      "record_count": 1101,
+      "total_amount": -40.56,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Bank Payments",
+        "Transfer Fees",
+        "-"
+      ],
+      "record_count": 1075,
+      "total_amount": 765.8265087796,
+      "date_range": "2024-04-24 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Card Payments",
+        "ATM",
+        "Fair Usage Fee"
+      ],
+      "record_count": 112,
+      "total_amount": 383.1669391637,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Card Payments",
+        "ATM",
+        "Interchange Fee"
+      ],
+      "record_count": 375,
+      "total_amount": 211.6215814198,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Card Payments",
+        "ATM",
+        "Partner: Fire"
+      ],
+      "record_count": 3741,
+      "total_amount": -534.7563751045,
+      "date_range": "2024-04-24 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Card Payments",
+        "ATM",
+        "Partner: Ice"
+      ],
+      "record_count": 2766,
+      "total_amount": -384.1709274264,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Card Payments",
+        "Interchange Fees",
+        "Partner: Fire"
+      ],
+      "record_count": 9801,
+      "total_amount": 1934.9170040612,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Card Payments",
+        "Interchange Fees",
+        "Partner: Ice"
+      ],
+      "record_count": 39684,
+      "total_amount": 2158.721248772,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Card Payments",
+        "Top-ups",
+        "Partner: Fire"
+      ],
+      "record_count": 10802,
+      "total_amount": -1228.9599301182,
+      "date_range": "2024-04-24 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Card Payments",
+        "Top-ups",
+        "Partner: Ice"
+      ],
+      "record_count": 12888,
+      "total_amount": -1547.3327828175,
+      "date_range": "2024-04-24 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Card Payments",
+        "Top-ups",
+        "Partner: Rock"
+      ],
+      "record_count": 51,
+      "total_amount": -26.3428622738,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Credit",
+        "Buy Now Pay Later",
+        "Interchange Fees"
+      ],
+      "record_count": 8,
+      "total_amount": 1.374995954,
+      "date_range": "2024-05-01 to 2024-07-18"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Credit",
+        "Buy Now Pay Later",
+        "Interest"
+      ],
+      "record_count": 52,
+      "total_amount": 10.5186012816,
+      "date_range": "2024-04-27 to 2024-07-22"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Credit",
+        "Buy Now Pay Later",
+        "Provisions"
+      ],
+      "record_count": 54,
+      "total_amount": -0.9596363712,
+      "date_range": "2024-04-30 to 2024-07-19"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Credit",
+        "Credit Cards",
+        "Interchange Fees"
+      ],
+      "record_count": 1,
+      "total_amount": 13.3296,
+      "date_range": "2024-07-22 to 2024-07-22"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Credit",
+        "Credit Cards",
+        "Interest"
+      ],
+      "record_count": 32,
+      "total_amount": 8.1384988515,
+      "date_range": "2024-04-25 to 2024-07-19"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Credit",
+        "Credit Cards",
+        "Provisions"
+      ],
+      "record_count": 44,
+      "total_amount": -14.4321816277,
+      "date_range": "2024-04-30 to 2024-07-21"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Credit",
+        "Loans",
+        "Interest"
+      ],
+      "record_count": 217,
+      "total_amount": 327.8073470059,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Credit",
+        "Loans",
+        "Provisions"
+      ],
+      "record_count": 125,
+      "total_amount": -27.4450148316,
+      "date_range": "2024-04-27 to 2024-07-20"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "FX",
+        "FX Fees",
+        "Fiat"
+      ],
+      "record_count": 225,
+      "total_amount": 459.0366268309,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "FX",
+        "FX Mark-up",
+        "Fiat"
+      ],
+      "record_count": 614,
+      "total_amount": 380.42454763,
+      "date_range": "2024-04-25 to 2024-07-22"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "FX",
+        "FX Spread",
+        "Commodities"
+      ],
+      "record_count": 8,
+      "total_amount": 1.4581860233,
+      "date_range": "2024-04-28 to 2024-07-14"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "FX",
+        "FX Spread",
+        "Fiat"
+      ],
+      "record_count": 2458,
+      "total_amount": 918.015064737,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Lifestyle",
+        "RevPoints",
+        "Points Purchases"
+      ],
+      "record_count": 155,
+      "total_amount": 265.6674792954,
+      "date_range": "2024-04-25 to 2024-07-22"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Lifestyle",
+        "Shopping Rewards",
+        "Ads"
+      ],
+      "record_count": 5,
+      "total_amount": 2.3809072118,
+      "date_range": "2024-04-30 to 2024-07-03"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Lifestyle",
+        "Shopping Rewards",
+        "Commissions"
+      ],
+      "record_count": 1,
+      "total_amount": 1.7118178659,
+      "date_range": "2024-04-28 to 2024-04-28"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Lifestyle",
+        "Travel",
+        "Lounge Key"
+      ],
+      "record_count": 87,
+      "total_amount": 160.2194723088,
+      "date_range": "2024-05-01 to 2024-07-12"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Lifestyle",
+        "Travel",
+        "Stays"
+      ],
+      "record_count": 1,
+      "total_amount": 14.6585902059,
+      "date_range": "2024-07-07 to 2024-07-07"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Lifestyle",
+        "Travel",
+        "eSIMs"
+      ],
+      "record_count": 9,
+      "total_amount": 130.907220338,
+      "date_range": "2024-04-29 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Other",
+        "Onboarding",
+        "Card Production & Delivery Charges"
+      ],
+      "record_count": 292,
+      "total_amount": -369.1571376859,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Other",
+        "Onboarding",
+        "Screening Charges"
+      ],
+      "record_count": 2698,
+      "total_amount": -65.1624493124,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Other",
+        "Onboarding",
+        "Vending Machine Rewards"
+      ],
+      "record_count": 3575,
+      "total_amount": -2796.8178358373,
+      "date_range": "2024-04-24 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Other",
+        "SMS Costs",
+        "-"
+      ],
+      "record_count": 328,
+      "total_amount": -27.82419,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Savings",
+        "Instant Access",
+        "On-balance"
+      ],
+      "record_count": 154,
+      "total_amount": 23.6551476465,
+      "date_range": "2024-04-25 to 2024-07-22"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Savings",
+        "Instant Access",
+        "Partner"
+      ],
+      "record_count": 1447,
+      "total_amount": 331.6384184194,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Savings",
+        "Money Market Funds",
+        "Partner"
+      ],
+      "record_count": 829,
+      "total_amount": 76.0859917945,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Subscriptions",
+        "Any Cause Cancellation Insurance",
+        "-"
+      ],
+      "record_count": 162,
+      "total_amount": 31.2642891616,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Subscriptions",
+        "Everyday Protection Insurance",
+        "-"
+      ],
+      "record_count": 6422,
+      "total_amount": -12.8471198888,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Subscriptions",
+        "Group Travel Insurance Policy",
+        "Partner: Apple Red"
+      ],
+      "record_count": 2,
+      "total_amount": -1.0480842013,
+      "date_range": "2024-05-01 to 2024-07-01"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Subscriptions",
+        "Group Travel Insurance Policy",
+        "Partner: Matt Black"
+      ],
+      "record_count": 3400,
+      "total_amount": -67.8326985977,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Subscriptions",
+        "Group Travel Insurance Policy",
+        "Partner: Monochrome"
+      ],
+      "record_count": 1186,
+      "total_amount": -56.5138993444,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Subscriptions",
+        "Plan Fees",
+        "Metal"
+      ],
+      "record_count": 2323,
+      "total_amount": 1028.1890863872,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Subscriptions",
+        "Plan Fees",
+        "Plus"
+      ],
+      "record_count": 1452,
+      "total_amount": 179.8133009267,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Subscriptions",
+        "Plan Fees",
+        "Premium"
+      ],
+      "record_count": 2809,
+      "total_amount": 825.3361656514,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Revolut Retail",
+        "Subscriptions",
+        "Plan Fees",
+        "Ultra"
+      ],
+      "record_count": 209,
+      "total_amount": 235.3067641298,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Treasury",
+        "Interest Income",
+        "Cash at Banks",
+        "-"
+      ],
+      "record_count": 61590,
+      "total_amount": 2679.0258572235,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Treasury",
+        "Interest Income",
+        "Other Financial Assets",
+        "-"
+      ],
+      "record_count": 15382,
+      "total_amount": 664.8870101889,
+      "date_range": "2024-04-25 to 2024-07-23"
+    },
+    {
+      "hierarchy": [
+        "Treasury",
+        "Market Making PnL",
+        "Other Financial Assets",
+        "-"
+      ],
+      "record_count": 2743,
+      "total_amount": 157.9679398494,
+      "date_range": "2024-04-25 to 2024-07-23"
+    }
+  ],
+  "deep_analysis": {
+    "timestamp": "2025-08-29T21:59:47.644598",
+    "partner_account_analysis": {
+      "summary": {
+        "total_partner_accounts": 18,
+        "accounts_with_multiple_mappings": 9
+      },
+      "details": {
+        "Partner: Alpha": [
+          {
+            "hierarchy": "Revolut Business \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 2,
+            "total_amount": -2.67,
+            "unique_users": 2
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 15,
+            "total_amount": -20.74,
+            "unique_users": 15
+          }
+        ],
+        "Partner: Apple Red": [
+          {
+            "hierarchy": "Revolut Retail \u2192 Subscriptions \u2192 Group Travel Insurance Policy",
+            "record_count": 2,
+            "total_amount": -1.0480842013,
+            "unique_users": 2
+          }
+        ],
+        "Partner: Beta": [
+          {
+            "hierarchy": "Revolut Business \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 1,
+            "total_amount": -0.1162394548,
+            "unique_users": 1
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 16,
+            "total_amount": -7.3006604502,
+            "unique_users": 16
+          }
+        ],
+        "Partner: Circle": [
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 6,
+            "total_amount": -0.2870853741,
+            "unique_users": 6
+          }
+        ],
+        "Partner: Cross": [
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 253,
+            "total_amount": -13.1972078045,
+            "unique_users": 253
+          }
+        ],
+        "Partner: Delta": [
+          {
+            "hierarchy": "Revolut Business \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 34,
+            "total_amount": -0.124773805,
+            "unique_users": 34
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 1185,
+            "total_amount": -3.7433837816,
+            "unique_users": 1185
+          }
+        ],
+        "Partner: Fire": [
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 ATM",
+            "record_count": 4,
+            "total_amount": -0.7126316927,
+            "unique_users": 4
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 Interchange Fees",
+            "record_count": 82,
+            "total_amount": 169.5290387108,
+            "unique_users": 82
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 POS Charges",
+            "record_count": 21,
+            "total_amount": -4.5113429331,
+            "unique_users": 21
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 Top-ups",
+            "record_count": 5,
+            "total_amount": -0.6113967995,
+            "unique_users": 5
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Card Payments \u2192 ATM",
+            "record_count": 3741,
+            "total_amount": -534.7563751045,
+            "unique_users": 3738
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Card Payments \u2192 Interchange Fees",
+            "record_count": 9801,
+            "total_amount": 1934.9170040612,
+            "unique_users": 9794
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Card Payments \u2192 Top-ups",
+            "record_count": 10802,
+            "total_amount": -1228.9599301182,
+            "unique_users": 10796
+          }
+        ],
+        "Partner: Gamma": [
+          {
+            "hierarchy": "Revolut Business \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 2,
+            "total_amount": -2.05,
+            "unique_users": 2
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 17,
+            "total_amount": -13.52,
+            "unique_users": 17
+          }
+        ],
+        "Partner: Ice": [
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 ATM",
+            "record_count": 26,
+            "total_amount": -12.1622738136,
+            "unique_users": 26
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 Interchange Fees",
+            "record_count": 80,
+            "total_amount": 346.0071196291,
+            "unique_users": 80
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 POS Charges",
+            "record_count": 136,
+            "total_amount": -34.3681092302,
+            "unique_users": 136
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 Top-ups",
+            "record_count": 13,
+            "total_amount": -2.5830697768,
+            "unique_users": 13
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Card Payments \u2192 ATM",
+            "record_count": 2766,
+            "total_amount": -384.1709274264,
+            "unique_users": 2765
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Card Payments \u2192 Interchange Fees",
+            "record_count": 39684,
+            "total_amount": 2158.721248772,
+            "unique_users": 39449
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Card Payments \u2192 Top-ups",
+            "record_count": 12888,
+            "total_amount": -1547.3327828175,
+            "unique_users": 12879
+          }
+        ],
+        "Partner: Matt Black": [
+          {
+            "hierarchy": "Revolut Retail \u2192 Subscriptions \u2192 Group Travel Insurance Policy",
+            "record_count": 3400,
+            "total_amount": -67.8326985977,
+            "unique_users": 3400
+          }
+        ],
+        "Partner: Monochrome": [
+          {
+            "hierarchy": "Revolut Retail \u2192 Subscriptions \u2192 Group Travel Insurance Policy",
+            "record_count": 1186,
+            "total_amount": -56.5138993444,
+            "unique_users": 1185
+          }
+        ],
+        "Partner: Psi": [
+          {
+            "hierarchy": "Revolut Business \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 4,
+            "total_amount": -0.0825023001,
+            "unique_users": 4
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 193,
+            "total_amount": -18.8473450035,
+            "unique_users": 193
+          }
+        ],
+        "Partner: Rock": [
+          {
+            "hierarchy": "Revolut Retail \u2192 Card Payments \u2192 Top-ups",
+            "record_count": 51,
+            "total_amount": -26.3428622738,
+            "unique_users": 51
+          }
+        ],
+        "Partner: Square": [
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 49,
+            "total_amount": -53.9911183171,
+            "unique_users": 49
+          }
+        ],
+        "Partner: Star": [
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 15,
+            "total_amount": -1.8751110121,
+            "unique_users": 15
+          }
+        ],
+        "Partner: Theta": [
+          {
+            "hierarchy": "Revolut Business \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 6,
+            "total_amount": -1.4,
+            "unique_users": 6
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 25,
+            "total_amount": -30.1,
+            "unique_users": 25
+          }
+        ],
+        "Partner: Triangle": [
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 16,
+            "total_amount": -1.460913939,
+            "unique_users": 16
+          }
+        ],
+        "Partner: Zeta": [
+          {
+            "hierarchy": "Revolut Business \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 51,
+            "total_amount": -1.89,
+            "unique_users": 51
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges",
+            "record_count": 1101,
+            "total_amount": -40.56,
+            "unique_users": 1101
+          }
+        ]
+      }
+    },
+    "retail_vs_business_comparison": {
+      "Revolut Retail": [
+        {
+          "l2": "Card Payments",
+          "l3": "Interchange Fees",
+          "l4_count": 2,
+          "record_count": 49485,
+          "total_amount": 4093.6382528332,
+          "avg_amount": 0.0827248308140487,
+          "unique_users": 49213
+        },
+        {
+          "l2": "Subscriptions",
+          "l3": "Plan Fees",
+          "l4_count": 4,
+          "record_count": 6793,
+          "total_amount": 2268.6453170951,
+          "avg_amount": 0.3339681020307817,
+          "unique_users": 6787
+        },
+        {
+          "l2": "FX",
+          "l3": "FX Spread",
+          "l4_count": 2,
+          "record_count": 2466,
+          "total_amount": 919.4732507603,
+          "avg_amount": 0.372860199010665,
+          "unique_users": 2466
+        },
+        {
+          "l2": "Bank Payments",
+          "l3": "Transfer Fees",
+          "l4_count": 1,
+          "record_count": 1075,
+          "total_amount": 765.8265087796,
+          "avg_amount": 0.7123967523531163,
+          "unique_users": 1074
+        },
+        {
+          "l2": "FX",
+          "l3": "FX Fees",
+          "l4_count": 1,
+          "record_count": 225,
+          "total_amount": 459.0366268309,
+          "avg_amount": 2.0401627859151112,
+          "unique_users": 225
+        },
+        {
+          "l2": "FX",
+          "l3": "FX Mark-up",
+          "l4_count": 1,
+          "record_count": 614,
+          "total_amount": 380.42454763,
+          "avg_amount": 0.6195839537947883,
+          "unique_users": 614
+        },
+        {
+          "l2": "Savings",
+          "l3": "Instant Access",
+          "l4_count": 2,
+          "record_count": 1601,
+          "total_amount": 355.2935660659,
+          "avg_amount": 0.22191977892935666,
+          "unique_users": 1601
+        },
+        {
+          "l2": "Lifestyle",
+          "l3": "Travel",
+          "l4_count": 3,
+          "record_count": 97,
+          "total_amount": 305.7852828527,
+          "avg_amount": 3.1524255964195875,
+          "unique_users": 97
+        },
+        {
+          "l2": "Credit",
+          "l3": "Loans",
+          "l4_count": 2,
+          "record_count": 342,
+          "total_amount": 300.3623321743,
+          "avg_amount": 0.8782524332581871,
+          "unique_users": 342
+        },
+        {
+          "l2": "Lifestyle",
+          "l3": "RevPoints",
+          "l4_count": 1,
+          "record_count": 155,
+          "total_amount": 265.6674792954,
+          "avg_amount": 1.7139837373896774,
+          "unique_users": 154
+        },
+        {
+          "l2": "Savings",
+          "l3": "Money Market Funds",
+          "l4_count": 1,
+          "record_count": 829,
+          "total_amount": 76.0859917945,
+          "avg_amount": 0.09178044848552473,
+          "unique_users": 829
+        },
+        {
+          "l2": "Subscriptions",
+          "l3": "Any Cause Cancellation Insurance",
+          "l4_count": 1,
+          "record_count": 162,
+          "total_amount": 31.2642891616,
+          "avg_amount": 0.1929894392691358,
+          "unique_users": 162
+        },
+        {
+          "l2": "Credit",
+          "l3": "Buy Now Pay Later",
+          "l4_count": 3,
+          "record_count": 114,
+          "total_amount": 10.9339608644,
+          "avg_amount": 0.09591193740701755,
+          "unique_users": 114
+        },
+        {
+          "l2": "Credit",
+          "l3": "Credit Cards",
+          "l4_count": 3,
+          "record_count": 77,
+          "total_amount": 7.0359172238,
+          "avg_amount": 0.09137554836103896,
+          "unique_users": 77
+        },
+        {
+          "l2": "Lifestyle",
+          "l3": "Shopping Rewards",
+          "l4_count": 2,
+          "record_count": 6,
+          "total_amount": 4.0927250777,
+          "avg_amount": 0.6821208462833334,
+          "unique_users": 6
+        },
+        {
+          "l2": "Subscriptions",
+          "l3": "Everyday Protection Insurance",
+          "l4_count": 1,
+          "record_count": 6422,
+          "total_amount": -12.8471198888,
+          "avg_amount": -0.002000485812644036,
+          "unique_users": 6416
+        },
+        {
+          "l2": "Other",
+          "l3": "SMS Costs",
+          "l4_count": 1,
+          "record_count": 328,
+          "total_amount": -27.82419,
+          "avg_amount": -0.08482984756097561,
+          "unique_users": 328
+        },
+        {
+          "l2": "Subscriptions",
+          "l3": "Group Travel Insurance Policy",
+          "l4_count": 3,
+          "record_count": 4588,
+          "total_amount": -125.3946821434,
+          "avg_amount": -0.0273310118010898,
+          "unique_users": 4587
+        },
+        {
+          "l2": "Bank Payments",
+          "l3": "Partner Charges",
+          "l4_count": 12,
+          "record_count": 2891,
+          "total_amount": -205.6228256821,
+          "avg_amount": -0.07112515589142165,
+          "unique_users": 2891
+        },
+        {
+          "l2": "Card Payments",
+          "l3": "ATM",
+          "l4_count": 4,
+          "record_count": 6994,
+          "total_amount": -324.1387819474,
+          "avg_amount": -0.046345264790877895,
+          "unique_users": 6990
+        },
+        {
+          "l2": "Card Payments",
+          "l3": "Top-ups",
+          "l4_count": 3,
+          "record_count": 23741,
+          "total_amount": -2802.6355752095,
+          "avg_amount": -0.11805044333471632,
+          "unique_users": 23723
+        },
+        {
+          "l2": "Other",
+          "l3": "Onboarding",
+          "l4_count": 3,
+          "record_count": 6565,
+          "total_amount": -3231.1374228356,
+          "avg_amount": -0.49217630203131757,
+          "unique_users": 6530
+        }
+      ],
+      "Revolut Business": [
+        {
+          "l2": "Card Payments",
+          "l3": "Interchange Fees",
+          "l4_count": 2,
+          "record_count": 162,
+          "total_amount": 515.5361583399,
+          "avg_amount": 3.182321965061111,
+          "unique_users": 162
+        },
+        {
+          "l2": "FX",
+          "l3": "FX Fees",
+          "l4_count": 1,
+          "record_count": 5,
+          "total_amount": 319.4052855756,
+          "avg_amount": 63.88105711512,
+          "unique_users": 5
+        },
+        {
+          "l2": "Subscriptions",
+          "l3": "Grow",
+          "l4_count": 1,
+          "record_count": 148,
+          "total_amount": 146.4450006556,
+          "avg_amount": 0.989493247672973,
+          "unique_users": 148
+        },
+        {
+          "l2": "Subscriptions",
+          "l3": "Enterprise",
+          "l4_count": 1,
+          "record_count": 16,
+          "total_amount": 136.2899060599,
+          "avg_amount": 8.51811912874375,
+          "unique_users": 16
+        },
+        {
+          "l2": "Subscriptions",
+          "l3": "Scale",
+          "l4_count": 1,
+          "record_count": 31,
+          "total_amount": 89.7871441406,
+          "avg_amount": 2.8963594884064516,
+          "unique_users": 31
+        },
+        {
+          "l2": "Bank Payments",
+          "l3": "Transfer Fees",
+          "l4_count": 1,
+          "record_count": 11,
+          "total_amount": 72.3941296448,
+          "avg_amount": 6.581284513163636,
+          "unique_users": 11
+        },
+        {
+          "l2": "Card Payments",
+          "l3": "Top-ups",
+          "l4_count": 3,
+          "record_count": 38,
+          "total_amount": 36.8055334237,
+          "avg_amount": 0.9685666690447369,
+          "unique_users": 38
+        },
+        {
+          "l2": "Merchant Acquiring",
+          "l3": "Online",
+          "l4_count": 3,
+          "record_count": 8,
+          "total_amount": 27.2520793066,
+          "avg_amount": 3.406509913325,
+          "unique_users": 8
+        },
+        {
+          "l2": "Treasury Services",
+          "l3": "Savings",
+          "l4_count": 2,
+          "record_count": 9,
+          "total_amount": 18.4772180432,
+          "avg_amount": 2.053024227022222,
+          "unique_users": 9
+        },
+        {
+          "l2": "FX",
+          "l3": "FX Mark-up",
+          "l4_count": 1,
+          "record_count": 8,
+          "total_amount": 16.8031491456,
+          "avg_amount": 2.1003936432,
+          "unique_users": 8
+        },
+        {
+          "l2": "Other",
+          "l3": "Expense Services",
+          "l4_count": 1,
+          "record_count": 2,
+          "total_amount": 8.2049737022,
+          "avg_amount": 4.1024868511,
+          "unique_users": 2
+        },
+        {
+          "l2": "Merchant Acquiring",
+          "l3": "Offline",
+          "l4_count": 2,
+          "record_count": 11,
+          "total_amount": 3.8899709026,
+          "avg_amount": 0.3536337184181818,
+          "unique_users": 11
+        },
+        {
+          "l2": "Subscriptions",
+          "l3": "Freelance",
+          "l4_count": 1,
+          "record_count": 11,
+          "total_amount": 3.3524623299,
+          "avg_amount": 0.3047693027181818,
+          "unique_users": 11
+        },
+        {
+          "l2": "FX",
+          "l3": "FX Spread",
+          "l4_count": 1,
+          "record_count": 24,
+          "total_amount": 0.4483284947,
+          "avg_amount": 0.018680353945833332,
+          "unique_users": 24
+        },
+        {
+          "l2": "Other",
+          "l3": "SMS Costs",
+          "l4_count": 1,
+          "record_count": 30,
+          "total_amount": -2.38817,
+          "avg_amount": -0.07960566666666667,
+          "unique_users": 30
+        },
+        {
+          "l2": "Card Payments",
+          "l3": "ATM",
+          "l4_count": 4,
+          "record_count": 36,
+          "total_amount": -3.5099974948,
+          "avg_amount": -0.09749993041111112,
+          "unique_users": 36
+        },
+        {
+          "l2": "Bank Payments",
+          "l3": "Partner Charges",
+          "l4_count": 7,
+          "record_count": 100,
+          "total_amount": -8.3335155599,
+          "avg_amount": -0.083335155599,
+          "unique_users": 100
+        },
+        {
+          "l2": "Other",
+          "l3": "Onboarding",
+          "l4_count": 2,
+          "record_count": 95,
+          "total_amount": -13.9373367686,
+          "avg_amount": -0.1467088080905263,
+          "unique_users": 95
+        },
+        {
+          "l2": "Card Payments",
+          "l3": "POS Charges",
+          "l4_count": 2,
+          "record_count": 157,
+          "total_amount": -38.8794521633,
+          "avg_amount": -0.24763982269617835,
+          "unique_users": 157
+        }
+      ]
+    },
+    "fee_charge_analysis": {
+      "summary": {
+        "total_fees": 21,
+        "total_charges": 28,
+        "anomalies_found": 2
+      },
+      "details": {
+        "fees": [
+          {
+            "hierarchy": "Revolut Retail \u2192 Card Payments \u2192 Interchange Fees \u2192 Partner: Ice",
+            "total_amount": 2158.721248772,
+            "avg_amount": 0.05439777363098478,
+            "record_count": 39684,
+            "positive_count": 39682,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Card Payments \u2192 Interchange Fees \u2192 Partner: Fire",
+            "total_amount": 1934.9170040612,
+            "avg_amount": 0.197420365683216,
+            "record_count": 9801,
+            "positive_count": 9744,
+            "negative_count": 29,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Subscriptions \u2192 Plan Fees \u2192 Metal",
+            "total_amount": 1028.1890863872,
+            "avg_amount": 0.4426126071404219,
+            "record_count": 2323,
+            "positive_count": 2323,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Subscriptions \u2192 Plan Fees \u2192 Premium",
+            "total_amount": 825.3361656514,
+            "avg_amount": 0.2938184996978996,
+            "record_count": 2809,
+            "positive_count": 2809,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Transfer Fees \u2192 -",
+            "total_amount": 765.8265087796,
+            "avg_amount": 0.7123967523531163,
+            "record_count": 1075,
+            "positive_count": 1075,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 FX \u2192 FX Fees \u2192 Fiat",
+            "total_amount": 459.0366268309,
+            "avg_amount": 2.0401627859151112,
+            "record_count": 225,
+            "positive_count": 225,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Card Payments \u2192 ATM \u2192 Fair Usage Fee",
+            "total_amount": 383.1669391637,
+            "avg_amount": 3.4211333853901786,
+            "record_count": 112,
+            "positive_count": 112,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 Interchange Fees \u2192 Partner: Ice",
+            "total_amount": 346.0071196291,
+            "avg_amount": 4.32508899536375,
+            "record_count": 80,
+            "positive_count": 80,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 FX \u2192 FX Fees \u2192 Fiat",
+            "total_amount": 319.4052855756,
+            "avg_amount": 63.88105711512,
+            "record_count": 5,
+            "positive_count": 5,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Subscriptions \u2192 Plan Fees \u2192 Ultra",
+            "total_amount": 235.3067641298,
+            "avg_amount": 1.125869684831579,
+            "record_count": 209,
+            "positive_count": 209,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Card Payments \u2192 ATM \u2192 Interchange Fee",
+            "total_amount": 211.6215814198,
+            "avg_amount": 0.5643242171194667,
+            "record_count": 375,
+            "positive_count": 350,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Subscriptions \u2192 Plan Fees \u2192 Plus",
+            "total_amount": 179.8133009267,
+            "avg_amount": 0.12383836151976584,
+            "record_count": 1452,
+            "positive_count": 1452,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 Interchange Fees \u2192 Partner: Fire",
+            "total_amount": 169.5290387108,
+            "avg_amount": 2.0674273013512194,
+            "record_count": 82,
+            "positive_count": 78,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Bank Payments \u2192 Transfer Fees \u2192 -",
+            "total_amount": 72.3941296448,
+            "avg_amount": 6.581284513163636,
+            "record_count": 11,
+            "positive_count": 11,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Merchant Acquiring \u2192 Online \u2192 Transaction Fees",
+            "total_amount": 28.3639628779,
+            "avg_amount": 7.090990719475,
+            "record_count": 4,
+            "positive_count": 4,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Credit \u2192 Credit Cards \u2192 Interchange Fees",
+            "total_amount": 13.3296,
+            "avg_amount": 13.3296,
+            "record_count": 1,
+            "positive_count": 1,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 ATM \u2192 Fair Usage Fees",
+            "total_amount": 6.5301924901,
+            "avg_amount": 3.26509624505,
+            "record_count": 2,
+            "positive_count": 2,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Merchant Acquiring \u2192 Offline \u2192 Transaction Fees",
+            "total_amount": 4.1007178443,
+            "avg_amount": 0.41007178443,
+            "record_count": 10,
+            "positive_count": 10,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 ATM \u2192 Interchange Fees",
+            "total_amount": 2.8347155214,
+            "avg_amount": 0.70867888035,
+            "record_count": 4,
+            "positive_count": 3,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Credit \u2192 Buy Now Pay Later \u2192 Interchange Fees",
+            "total_amount": 1.374995954,
+            "avg_amount": 0.17187449425,
+            "record_count": 8,
+            "positive_count": 8,
+            "negative_count": 0,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 Top-ups \u2192 Top-Up Surcharge Fee",
+            "total_amount": 40.0,
+            "avg_amount": 2.0,
+            "record_count": 20,
+            "positive_count": 20,
+            "negative_count": 0,
+            "validation_status": "ANOMALY: Positive Charge"
+          }
+        ],
+        "charges": [
+          {
+            "hierarchy": "Revolut Business \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Psi",
+            "total_amount": -0.0825023001,
+            "avg_amount": -0.020625575025,
+            "record_count": 4,
+            "positive_count": 0,
+            "negative_count": 4,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Beta",
+            "total_amount": -0.1162394548,
+            "avg_amount": -0.1162394548,
+            "record_count": 1,
+            "positive_count": 0,
+            "negative_count": 1,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Delta",
+            "total_amount": -0.124773805,
+            "avg_amount": -0.003669817794117647,
+            "record_count": 34,
+            "positive_count": 0,
+            "negative_count": 34,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Merchant Acquiring \u2192 Offline \u2192 Card Scheme Charges",
+            "total_amount": -0.2107469417,
+            "avg_amount": -0.2107469417,
+            "record_count": 1,
+            "positive_count": 0,
+            "negative_count": 1,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Circle",
+            "total_amount": -0.2870853741,
+            "avg_amount": -0.04784756235,
+            "record_count": 6,
+            "positive_count": 0,
+            "negative_count": 3,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Merchant Acquiring \u2192 Online \u2192 Interchange Charges",
+            "total_amount": -1.2194291704,
+            "avg_amount": -0.6097145852,
+            "record_count": 2,
+            "positive_count": 0,
+            "negative_count": 2,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Theta",
+            "total_amount": -1.4,
+            "avg_amount": -0.23333333333333334,
+            "record_count": 6,
+            "positive_count": 0,
+            "negative_count": 6,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Triangle",
+            "total_amount": -1.460913939,
+            "avg_amount": -0.0913071211875,
+            "record_count": 16,
+            "positive_count": 0,
+            "negative_count": 1,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Star",
+            "total_amount": -1.8751110121,
+            "avg_amount": -0.12500740080666667,
+            "record_count": 15,
+            "positive_count": 0,
+            "negative_count": 15,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Zeta",
+            "total_amount": -1.89,
+            "avg_amount": -0.03705882352941176,
+            "record_count": 51,
+            "positive_count": 0,
+            "negative_count": 51,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Gamma",
+            "total_amount": -2.05,
+            "avg_amount": -1.025,
+            "record_count": 2,
+            "positive_count": 0,
+            "negative_count": 2,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Other \u2192 Onboarding \u2192 Screening Charges",
+            "total_amount": -2.3778821527,
+            "avg_amount": -0.029356569786419755,
+            "record_count": 81,
+            "positive_count": 0,
+            "negative_count": 81,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Alpha",
+            "total_amount": -2.67,
+            "avg_amount": -1.335,
+            "record_count": 2,
+            "positive_count": 0,
+            "negative_count": 2,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Delta",
+            "total_amount": -3.7433837816,
+            "avg_amount": -0.00315897365535865,
+            "record_count": 1185,
+            "positive_count": 0,
+            "negative_count": 1185,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 POS Charges \u2192 Partner: Fire",
+            "total_amount": -4.5113429331,
+            "avg_amount": -0.21482585395714285,
+            "record_count": 21,
+            "positive_count": 0,
+            "negative_count": 21,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Beta",
+            "total_amount": -7.3006604502,
+            "avg_amount": -0.4562912781375,
+            "record_count": 16,
+            "positive_count": 0,
+            "negative_count": 16,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Other \u2192 Onboarding \u2192 Card Production & Delivery Charges",
+            "total_amount": -11.5594546159,
+            "avg_amount": -0.8256753297071429,
+            "record_count": 14,
+            "positive_count": 0,
+            "negative_count": 14,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Cross",
+            "total_amount": -13.1972078045,
+            "avg_amount": -0.05216287669762846,
+            "record_count": 253,
+            "positive_count": 0,
+            "negative_count": 253,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Gamma",
+            "total_amount": -13.52,
+            "avg_amount": -0.7952941176470588,
+            "record_count": 17,
+            "positive_count": 0,
+            "negative_count": 17,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Psi",
+            "total_amount": -18.8473450035,
+            "avg_amount": -0.0976546373238342,
+            "record_count": 193,
+            "positive_count": 0,
+            "negative_count": 193,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Alpha",
+            "total_amount": -20.74,
+            "avg_amount": -1.3826666666666667,
+            "record_count": 15,
+            "positive_count": 0,
+            "negative_count": 15,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Theta",
+            "total_amount": -30.1,
+            "avg_amount": -1.204,
+            "record_count": 25,
+            "positive_count": 0,
+            "negative_count": 25,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 POS Charges \u2192 Partner: Ice",
+            "total_amount": -34.3681092302,
+            "avg_amount": -0.2527066855161765,
+            "record_count": 136,
+            "positive_count": 0,
+            "negative_count": 136,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Zeta",
+            "total_amount": -40.56,
+            "avg_amount": -0.03683923705722071,
+            "record_count": 1101,
+            "positive_count": 0,
+            "negative_count": 1101,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Bank Payments \u2192 Partner Charges \u2192 Partner: Square",
+            "total_amount": -53.9911183171,
+            "avg_amount": -1.1018595574918366,
+            "record_count": 49,
+            "positive_count": 0,
+            "negative_count": 49,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Other \u2192 Onboarding \u2192 Screening Charges",
+            "total_amount": -65.1624493124,
+            "avg_amount": -0.024152130953447,
+            "record_count": 2698,
+            "positive_count": 0,
+            "negative_count": 2698,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Retail \u2192 Other \u2192 Onboarding \u2192 Card Production & Delivery Charges",
+            "total_amount": -369.1571376859,
+            "avg_amount": -1.2642367728969177,
+            "record_count": 292,
+            "positive_count": 0,
+            "negative_count": 292,
+            "validation_status": "Normal"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Merchant Acquiring \u2192 Online \u2192 Card Scheme Charges",
+            "total_amount": 0.1075455991,
+            "avg_amount": 0.05377279955,
+            "record_count": 2,
+            "positive_count": 2,
+            "negative_count": 0,
+            "validation_status": "ANOMALY: Positive Charge"
+          }
+        ],
+        "anomalies": [
+          {
+            "hierarchy": "Revolut Business \u2192 Card Payments \u2192 Top-ups \u2192 Top-Up Surcharge Fee",
+            "total_amount": 40.0,
+            "avg_amount": 2.0,
+            "record_count": 20,
+            "positive_count": 20,
+            "negative_count": 0,
+            "validation_status": "ANOMALY: Positive Charge"
+          },
+          {
+            "hierarchy": "Revolut Business \u2192 Merchant Acquiring \u2192 Online \u2192 Card Scheme Charges",
+            "total_amount": 0.1075455991,
+            "avg_amount": 0.05377279955,
+            "record_count": 2,
+            "positive_count": 2,
+            "negative_count": 0,
+            "validation_status": "ANOMALY: Positive Charge"
+          }
+        ]
+      }
+    },
+    "hierarchy_depth_analysis": {
+      "depth_3": [
+        {
+          "hierarchy": [
+            "Treasury",
+            "Interest Income",
+            "Cash at Banks",
+            "-"
+          ],
+          "record_count": 61590,
+          "total_amount": 2679.0258572235
+        },
+        {
+          "hierarchy": [
+            "Treasury",
+            "Interest Income",
+            "Other Financial Assets",
+            "-"
+          ],
+          "record_count": 15382,
+          "total_amount": 664.8870101889
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Subscriptions",
+            "Everyday Protection Insurance",
+            "-"
+          ],
+          "record_count": 6422,
+          "total_amount": -12.8471198888
+        },
+        {
+          "hierarchy": [
+            "Treasury",
+            "Market Making PnL",
+            "Other Financial Assets",
+            "-"
+          ],
+          "record_count": 2743,
+          "total_amount": 157.9679398494
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Bank Payments",
+            "Transfer Fees",
+            "-"
+          ],
+          "record_count": 1075,
+          "total_amount": 765.8265087796
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Other",
+            "SMS Costs",
+            "-"
+          ],
+          "record_count": 328,
+          "total_amount": -27.82419
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Subscriptions",
+            "Any Cause Cancellation Insurance",
+            "-"
+          ],
+          "record_count": 162,
+          "total_amount": 31.2642891616
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Subscriptions",
+            "Grow",
+            "-"
+          ],
+          "record_count": 148,
+          "total_amount": 146.4450006556
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Subscriptions",
+            "Scale",
+            "-"
+          ],
+          "record_count": 31,
+          "total_amount": 89.7871441406
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Subscriptions",
+            "Enterprise",
+            "-"
+          ],
+          "record_count": 16,
+          "total_amount": 136.2899060599
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Bank Payments",
+            "Transfer Fees",
+            "-"
+          ],
+          "record_count": 11,
+          "total_amount": 72.3941296448
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Subscriptions",
+            "Freelance",
+            "-"
+          ],
+          "record_count": 11,
+          "total_amount": 3.3524623299
+        }
+      ],
+      "depth_4": [
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Card Payments",
+            "Interchange Fees",
+            "Partner: Ice"
+          ],
+          "record_count": 39684,
+          "total_amount": 2158.721248772
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Card Payments",
+            "Top-ups",
+            "Partner: Ice"
+          ],
+          "record_count": 12888,
+          "total_amount": -1547.3327828175
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Card Payments",
+            "Top-ups",
+            "Partner: Fire"
+          ],
+          "record_count": 10802,
+          "total_amount": -1228.9599301182
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Card Payments",
+            "Interchange Fees",
+            "Partner: Fire"
+          ],
+          "record_count": 9801,
+          "total_amount": 1934.9170040612
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Card Payments",
+            "ATM",
+            "Partner: Fire"
+          ],
+          "record_count": 3741,
+          "total_amount": -534.7563751045
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Other",
+            "Onboarding",
+            "Vending Machine Rewards"
+          ],
+          "record_count": 3575,
+          "total_amount": -2796.8178358373
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Subscriptions",
+            "Group Travel Insurance Policy",
+            "Partner: Matt Black"
+          ],
+          "record_count": 3400,
+          "total_amount": -67.8326985977
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Subscriptions",
+            "Plan Fees",
+            "Premium"
+          ],
+          "record_count": 2809,
+          "total_amount": 825.3361656514
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Card Payments",
+            "ATM",
+            "Partner: Ice"
+          ],
+          "record_count": 2766,
+          "total_amount": -384.1709274264
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Other",
+            "Onboarding",
+            "Screening Charges"
+          ],
+          "record_count": 2698,
+          "total_amount": -65.1624493124
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "FX",
+            "FX Spread",
+            "Fiat"
+          ],
+          "record_count": 2458,
+          "total_amount": 918.015064737
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Subscriptions",
+            "Plan Fees",
+            "Metal"
+          ],
+          "record_count": 2323,
+          "total_amount": 1028.1890863872
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Subscriptions",
+            "Plan Fees",
+            "Plus"
+          ],
+          "record_count": 1452,
+          "total_amount": 179.8133009267
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Savings",
+            "Instant Access",
+            "Partner"
+          ],
+          "record_count": 1447,
+          "total_amount": 331.6384184194
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Subscriptions",
+            "Group Travel Insurance Policy",
+            "Partner: Monochrome"
+          ],
+          "record_count": 1186,
+          "total_amount": -56.5138993444
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Delta"
+          ],
+          "record_count": 1185,
+          "total_amount": -3.7433837816
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Zeta"
+          ],
+          "record_count": 1101,
+          "total_amount": -40.56
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Savings",
+            "Money Market Funds",
+            "Partner"
+          ],
+          "record_count": 829,
+          "total_amount": 76.0859917945
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "FX",
+            "FX Mark-up",
+            "Fiat"
+          ],
+          "record_count": 614,
+          "total_amount": 380.42454763
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Card Payments",
+            "ATM",
+            "Interchange Fee"
+          ],
+          "record_count": 375,
+          "total_amount": 211.6215814198
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Other",
+            "Onboarding",
+            "Card Production & Delivery Charges"
+          ],
+          "record_count": 292,
+          "total_amount": -369.1571376859
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Cross"
+          ],
+          "record_count": 253,
+          "total_amount": -13.1972078045
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "FX",
+            "FX Fees",
+            "Fiat"
+          ],
+          "record_count": 225,
+          "total_amount": 459.0366268309
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Credit",
+            "Loans",
+            "Interest"
+          ],
+          "record_count": 217,
+          "total_amount": 327.8073470059
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Subscriptions",
+            "Plan Fees",
+            "Ultra"
+          ],
+          "record_count": 209,
+          "total_amount": 235.3067641298
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Psi"
+          ],
+          "record_count": 193,
+          "total_amount": -18.8473450035
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Lifestyle",
+            "RevPoints",
+            "Points Purchases"
+          ],
+          "record_count": 155,
+          "total_amount": 265.6674792954
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Savings",
+            "Instant Access",
+            "On-balance"
+          ],
+          "record_count": 154,
+          "total_amount": 23.6551476465
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Card Payments",
+            "POS Charges",
+            "Partner: Ice"
+          ],
+          "record_count": 136,
+          "total_amount": -34.3681092302
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Credit",
+            "Loans",
+            "Provisions"
+          ],
+          "record_count": 125,
+          "total_amount": -27.4450148316
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Card Payments",
+            "ATM",
+            "Fair Usage Fee"
+          ],
+          "record_count": 112,
+          "total_amount": 383.1669391637
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Lifestyle",
+            "Travel",
+            "Lounge Key"
+          ],
+          "record_count": 87,
+          "total_amount": 160.2194723088
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Card Payments",
+            "Interchange Fees",
+            "Partner: Fire"
+          ],
+          "record_count": 82,
+          "total_amount": 169.5290387108
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Other",
+            "Onboarding",
+            "Screening Charges"
+          ],
+          "record_count": 81,
+          "total_amount": -2.3778821527
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Card Payments",
+            "Interchange Fees",
+            "Partner: Ice"
+          ],
+          "record_count": 80,
+          "total_amount": 346.0071196291
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Credit",
+            "Buy Now Pay Later",
+            "Provisions"
+          ],
+          "record_count": 54,
+          "total_amount": -0.9596363712
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Credit",
+            "Buy Now Pay Later",
+            "Interest"
+          ],
+          "record_count": 52,
+          "total_amount": 10.5186012816
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Card Payments",
+            "Top-ups",
+            "Partner: Rock"
+          ],
+          "record_count": 51,
+          "total_amount": -26.3428622738
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Zeta"
+          ],
+          "record_count": 51,
+          "total_amount": -1.89
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Square"
+          ],
+          "record_count": 49,
+          "total_amount": -53.9911183171
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Credit",
+            "Credit Cards",
+            "Provisions"
+          ],
+          "record_count": 44,
+          "total_amount": -14.4321816277
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Delta"
+          ],
+          "record_count": 34,
+          "total_amount": -0.124773805
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Credit",
+            "Credit Cards",
+            "Interest"
+          ],
+          "record_count": 32,
+          "total_amount": 8.1384988515
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Other",
+            "SMS Costs",
+            "Auth Verification"
+          ],
+          "record_count": 30,
+          "total_amount": -2.38817
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Card Payments",
+            "ATM",
+            "Partner: Ice"
+          ],
+          "record_count": 26,
+          "total_amount": -12.1622738136
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Theta"
+          ],
+          "record_count": 25,
+          "total_amount": -30.1
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "FX",
+            "FX Spread",
+            "Fiat"
+          ],
+          "record_count": 24,
+          "total_amount": 0.4483284947
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Card Payments",
+            "POS Charges",
+            "Partner: Fire"
+          ],
+          "record_count": 21,
+          "total_amount": -4.5113429331
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Card Payments",
+            "Top-ups",
+            "Top-Up Surcharge Fee"
+          ],
+          "record_count": 20,
+          "total_amount": 40.0
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Gamma"
+          ],
+          "record_count": 17,
+          "total_amount": -13.52
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Beta"
+          ],
+          "record_count": 16,
+          "total_amount": -7.3006604502
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Triangle"
+          ],
+          "record_count": 16,
+          "total_amount": -1.460913939
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Alpha"
+          ],
+          "record_count": 15,
+          "total_amount": -20.74
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Star"
+          ],
+          "record_count": 15,
+          "total_amount": -1.8751110121
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Other",
+            "Onboarding",
+            "Card Production & Delivery Charges"
+          ],
+          "record_count": 14,
+          "total_amount": -11.5594546159
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Card Payments",
+            "Top-ups",
+            "Partner: Ice"
+          ],
+          "record_count": 13,
+          "total_amount": -2.5830697768
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Merchant Acquiring",
+            "Offline",
+            "Transaction Fees"
+          ],
+          "record_count": 10,
+          "total_amount": 4.1007178443
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Lifestyle",
+            "Travel",
+            "eSIMs"
+          ],
+          "record_count": 9,
+          "total_amount": 130.907220338
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Treasury Services",
+            "Savings",
+            "Instant Access"
+          ],
+          "record_count": 8,
+          "total_amount": 18.4750217945
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "FX",
+            "FX Spread",
+            "Commodities"
+          ],
+          "record_count": 8,
+          "total_amount": 1.4581860233
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "FX",
+            "FX Mark-up",
+            "Fiat"
+          ],
+          "record_count": 8,
+          "total_amount": 16.8031491456
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Credit",
+            "Buy Now Pay Later",
+            "Interchange Fees"
+          ],
+          "record_count": 8,
+          "total_amount": 1.374995954
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Theta"
+          ],
+          "record_count": 6,
+          "total_amount": -1.4
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Circle"
+          ],
+          "record_count": 6,
+          "total_amount": -0.2870853741
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "FX",
+            "FX Fees",
+            "Fiat"
+          ],
+          "record_count": 5,
+          "total_amount": 319.4052855756
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Lifestyle",
+            "Shopping Rewards",
+            "Ads"
+          ],
+          "record_count": 5,
+          "total_amount": 2.3809072118
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Card Payments",
+            "Top-ups",
+            "Partner: Fire"
+          ],
+          "record_count": 5,
+          "total_amount": -0.6113967995
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Merchant Acquiring",
+            "Online",
+            "Transaction Fees"
+          ],
+          "record_count": 4,
+          "total_amount": 28.3639628779
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Card Payments",
+            "ATM",
+            "Interchange Fees"
+          ],
+          "record_count": 4,
+          "total_amount": 2.8347155214
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Psi"
+          ],
+          "record_count": 4,
+          "total_amount": -0.0825023001
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Card Payments",
+            "ATM",
+            "Partner: Fire"
+          ],
+          "record_count": 4,
+          "total_amount": -0.7126316927
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Other",
+            "Expense Services",
+            "Other"
+          ],
+          "record_count": 2,
+          "total_amount": 8.2049737022
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Gamma"
+          ],
+          "record_count": 2,
+          "total_amount": -2.05
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Merchant Acquiring",
+            "Online",
+            "Interchange Charges"
+          ],
+          "record_count": 2,
+          "total_amount": -1.2194291704
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Card Payments",
+            "ATM",
+            "Fair Usage Fees"
+          ],
+          "record_count": 2,
+          "total_amount": 6.5301924901
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Subscriptions",
+            "Group Travel Insurance Policy",
+            "Partner: Apple Red"
+          ],
+          "record_count": 2,
+          "total_amount": -1.0480842013
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Merchant Acquiring",
+            "Online",
+            "Card Scheme Charges"
+          ],
+          "record_count": 2,
+          "total_amount": 0.1075455991
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Alpha"
+          ],
+          "record_count": 2,
+          "total_amount": -2.67
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Lifestyle",
+            "Shopping Rewards",
+            "Commissions"
+          ],
+          "record_count": 1,
+          "total_amount": 1.7118178659
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Lifestyle",
+            "Travel",
+            "Stays"
+          ],
+          "record_count": 1,
+          "total_amount": 14.6585902059
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Treasury Services",
+            "Savings",
+            "Money Market Funds"
+          ],
+          "record_count": 1,
+          "total_amount": 0.0021962487
+        },
+        {
+          "hierarchy": [
+            "Revolut Retail",
+            "Credit",
+            "Credit Cards",
+            "Interchange Fees"
+          ],
+          "record_count": 1,
+          "total_amount": 13.3296
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Bank Payments",
+            "Partner Charges",
+            "Partner: Beta"
+          ],
+          "record_count": 1,
+          "total_amount": -0.1162394548
+        },
+        {
+          "hierarchy": [
+            "Revolut Business",
+            "Merchant Acquiring",
+            "Offline",
+            "Card Scheme Charges"
+          ],
+          "record_count": 1,
+          "total_amount": -0.2107469417
+        }
+      ]
+    },
+    "business_rule_validation": {
+      "rules_checked": 0,
+      "violations_found": 0,
+      "details": []
+    },
+    "recommendations": [
+      "CRITICAL: Partner accounts (Fire, Ice) have inconsistent L3 mappings across ATM, Interchange Fees, POS Charges, and Top-ups",
+      "WARNING: Card Scheme Charges shows positive amounts but is labeled as 'charge' (should be cost/negative)",
+      "INFO: Consider standardizing partner account placement in hierarchy",
+      "INFO: Review the use of '-' placeholder in L4 accounts - consider using NULL or proper naming",
+      "SUCCESS: No orphaned accounts found - all hierarchies are complete",
+      "SUCCESS: Retail/Business split is clearly defined at L1 level"
+    ]
+  }
+}

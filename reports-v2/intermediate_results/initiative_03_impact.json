@@ -1,0 +1,132 @@
+{
+  "initiative": {
+    "name": "E-sims Launch with Third-party Vendor",
+    "team": "Lifestyle",
+    "implementation_date": "2024-04-15",
+    "analysis_period": {
+      "start": "2024-04-24",
+      "end": "2024-07-23",
+      "days": 91
+    }
+  },
+  "financial_impact": {
+    "revenue": {
+      "total_gbp": 130.91,
+      "monthly_average_gbp": 32.73,
+      "daily_average_gbp": 1.32
+    },
+    "costs": {
+      "total_gbp": 0.0,
+      "note": "No costs recorded in data - 100% GP margin suggests revenue-only recording"
+    },
+    "gross_profit": {
+      "total_gbp": 130.91,
+      "margin_percentage": 100.0
+    },
+    "projected_annual_impact": {
+      "revenue_gbp": 482.64,
+      "gross_profit_gbp": 482.64,
+      "note": "Linear projection based on current run rate"
+    }
+  },
+  "adoption_metrics": {
+    "unique_users": 9,
+    "total_transactions": 9,
+    "transactions_per_user": 1.0,
+    "arpu_gbp": 14.55,
+    "adoption_rate_percentage": 0.0047,
+    "total_active_users": 191412
+  },
+  "growth_trajectory": {
+    "monthly_performance": [
+      {
+        "month": "2024-04",
+        "transactions": 1,
+        "revenue_gbp": 6.82,
+        "avg_transaction_gbp": 6.82
+      },
+      {
+        "month": "2024-05",
+        "transactions": 3,
+        "revenue_gbp": 12.27,
+        "avg_transaction_gbp": 4.09
+      },
+      {
+        "month": "2024-06",
+        "transactions": 1,
+        "revenue_gbp": 7.0,
+        "avg_transaction_gbp": 7.0
+      },
+      {
+        "month": "2024-07",
+        "transactions": 4,
+        "revenue_gbp": 104.81,
+        "avg_transaction_gbp": 26.2
+      }
+    ],
+    "average_monthly_growth_percentage": 478.05,
+    "trend": "Strong acceleration"
+  },
+  "user_segmentation": {
+    "by_plan": [
+      {
+        "plan": "METAL",
+        "transactions": 1,
+        "revenue_gbp": 7.0,
+        "percentage_of_revenue": 5.35
+      },
+      {
+        "plan": "PREMIUM",
+        "transactions": 1,
+        "revenue_gbp": 4.4,
+        "percentage_of_revenue": 3.36
+      },
+      {
+        "plan": "STANDARD",
+        "transactions": 6,
+        "revenue_gbp": 116.15,
+        "percentage_of_revenue": 88.73
+      },
+      {
+        "plan": "ULTRA",
+        "transactions": 1,
+        "revenue_gbp": 3.36,
+        "percentage_of_revenue": 2.56
+      }
+    ]
+  },
+  "account_hierarchy": {
+    "level_1": "Revolut Retail",
+    "level_2": "Lifestyle",
+    "level_3": "Travel",
+    "level_4": "eSIMs"
+  },
+  "key_insights": [
+    "E-sims launched successfully on April 15, 2024 with first transaction on April 29",
+    "Generated \u00a3130.91 in revenue across 9 users during analysis period",
+    "Very low adoption rate (0.0047%) indicates early stage with significant growth potential",
+    "Strong month-over-month growth of 478% shows increasing traction",
+    "Standard plan users account for majority (88.7%) of eSIM revenue",
+    "100% gross profit margin suggests no direct costs recorded or revenue-only accounting",
+    "At current run rate, projected annual revenue of \u00a3482.64"
+  ],
+  "recommendations": [
+    "Increase marketing efforts to boost adoption from current 0.0047% penetration",
+    "Focus on Standard plan users who show highest engagement with eSIM product",
+    "Consider premium features for Metal/Ultra users to increase ARPU",
+    "Monitor cost structure - 100% GP margin may not reflect true unit economics",
+    "Track user retention and repeat purchases as product matures"
+  ],
+  "data_quality_notes": [
+    "Only 9 eSIM transactions found in entire dataset",
+    "No cost data recorded - all transactions show as revenue",
+    "Limited time series makes growth projections uncertain",
+    "Product appears to be in very early launch phase"
+  ],
+  "metadata": {
+    "analysis_date": "2025-08-29 22:20:59",
+    "data_source": "home_task_vf 2/dataset.csv",
+    "analyst": "AI Financial Analyst",
+    "confidence_level": "Medium - Limited data points but clear trend"
+  }
+}

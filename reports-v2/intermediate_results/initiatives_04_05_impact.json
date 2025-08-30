@@ -1,0 +1,75 @@
+{
+  "analysis_date": "2025-08-29T22:27:49.325959",
+  "analysis_type": "Post-implementation estimation",
+  "data_period": {
+    "start": "2024-04-24 00:00:00",
+    "end": "2024-07-23 00:00:00",
+    "implementation_date": "2024-04-01",
+    "note": "Dataset only contains post-implementation data"
+  },
+  "data_summary": {
+    "total_records": 196187,
+    "unique_users": 191412,
+    "unique_accounts_l3": 33
+  },
+  "initiatives": {
+    "initiative_4": {
+      "initiative_name": "Stays Cashback Reduction by 30%",
+      "implementation_date": "2024-04-01",
+      "accounts_affected": [
+        "Lifestyle"
+      ],
+      "analysis_type": "Post-implementation estimation",
+      "metrics": {
+        "current_weekly_revenue": 41.110391944724235,
+        "current_weekly_costs": NaN,
+        "current_cost_rate": NaN,
+        "estimated_old_cost_rate": NaN,
+        "estimated_cashback_reduction": 30.0,
+        "current_gp_margin": NaN,
+        "estimated_weekly_savings": NaN,
+        "estimated_annual_impact_gbp": NaN,
+        "data_points": 258,
+        "weeks_analyzed": 14
+      }
+    },
+    "initiative_5": {
+      "initiative_name": "HUF/RON First 2 Transfers Free for Premium",
+      "implementation_date": "2024-04-01",
+      "accounts_affected": [
+        "Bank Payments"
+      ],
+      "analysis_type": "Post-implementation estimation",
+      "metrics": {
+        "current_weekly_revenue": 1.798863810855321,
+        "current_weekly_tx_count": 4.923076923076923,
+        "current_weekly_users": 4.846153846153846,
+        "avg_revenue_per_tx": 0.3653942115799871,
+        "avg_tx_per_user_weekly": 1.015873015873016,
+        "free_transfers_per_user_monthly": 2,
+        "estimated_weekly_revenue_loss": 2.453704245465182,
+        "estimated_annual_revenue_loss": 127.59262076418946,
+        "data_points": 64,
+        "weeks_analyzed": 11,
+        "countries": {
+          "Hungary": 21,
+          "Romania": 43
+        }
+      }
+    }
+  },
+  "combined_impact": {
+    "total_annual_impact_gbp": NaN,
+    "initiative_4_contribution": NaN,
+    "initiative_5_contribution": -127.59262076418946,
+    "net_positive": false,
+    "accounts_affected": [
+      "Lifestyle",
+      "Bank Payments"
+    ]
+  },
+  "methodology_notes": {
+    "initiative_4": "Estimated pre-reduction costs by reversing 30% reduction on observed cost rates",
+    "initiative_5": "Estimated revenue loss based on 2 free transfers/month for observed Premium HUF/RON users"
+  }
+}

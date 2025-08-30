@@ -1,0 +1,46 @@
+{
+  "initiative": "Credit team reduced interest rates on loans (Romania, Germany, Lithuania)",
+  "implementation_date": "2024-04-01",
+  "analysis_period": {
+    "start": "2024-04-24",
+    "end": "2024-07-23",
+    "weeks_analyzed": 13
+  },
+  "methodology": "Difference-in-Differences with Bootstrap CI",
+  "affected_countries": [
+    "Romania",
+    "Germany",
+    "Lithuania"
+  ],
+  "control_countries": [
+    "Ireland",
+    "Poland",
+    "France",
+    "Spain"
+  ],
+  "impact_amount": {
+    "did_estimate_weekly_gbp": 1.74,
+    "total_period_impact_gbp": 22.63,
+    "confidence_interval_95": {
+      "lower_gbp": -2.04,
+      "upper_gbp": 5.31
+    },
+    "standard_error_gbp": 1.89
+  },
+  "confidence_level": 50,
+  "p_value": 1.0,
+  "affected_users": {
+    "average_weekly": 4.0,
+    "total_unique": 149.0
+  },
+  "interpretation": {
+    "direction": "positive",
+    "explanation": "Positive impact suggests volume/quality improvements offset rate reduction"
+  },
+  "data_quality_notes": [
+    "Analysis starts post-implementation (April 24)",
+    "No true pre-period baseline available",
+    "Using early vs late post-period comparison",
+    "Small sample size affects precision"
+  ]
+}

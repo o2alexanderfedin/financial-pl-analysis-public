@@ -1,0 +1,74 @@
+{
+  "impact_assessment": {
+    "initiative": "Cryptocurrency Features Expansion",
+    "analysis_date": "2025-08-29 23:18:51",
+    "data_period": {
+      "start": "2024-04-28",
+      "end": "2024-07-14"
+    },
+    "findings": {
+      "crypto_revenue_identified": 1.4581860233,
+      "crypto_transactions_identified": 8,
+      "revenue_scale": "minimal",
+      "activity_level": "very_low"
+    },
+    "conclusion": {
+      "status": "INCONCLUSIVE - INSUFFICIENT DATA",
+      "confidence_level": "LOW",
+      "revenue_impact_gbp": 1.4581860233,
+      "statistical_significance": "Cannot be determined",
+      "business_impact": "Negligible in current dataset"
+    },
+    "recommendations": [
+      "Crypto revenue in dataset is minimal (\u00a31.46)",
+      "Data may not capture crypto expansion period or features are categorized differently",
+      "Need longer time series or explicit crypto revenue categorization",
+      "Current dataset shows no measurable crypto expansion impact"
+    ],
+    "trend_analysis": {
+      "slope": 0.042315051140000004,
+      "r_squared": 0.019140128707619806,
+      "p_value": 0.7938022168594496,
+      "trend_significance": "not_significant",
+      "trend_direction": "increasing"
+    },
+    "changepoint_analysis": {
+      "potential_changepoints": [],
+      "most_significant": null
+    }
+  },
+  "detailed_analysis": {
+    "dataset_summary": {
+      "total_crypto_transactions": 8,
+      "unique_crypto_users": 8,
+      "total_crypto_revenue_gbp": 1.4581860233,
+      "date_range": {
+        "start": "2024-04-28",
+        "end": "2024-07-14"
+      }
+    },
+    "trend_analysis": {
+      "slope": 0.042315051140000004,
+      "r_squared": 0.019140128707619806,
+      "p_value": 0.7938022168594496,
+      "trend_significance": "not_significant",
+      "trend_direction": "increasing"
+    },
+    "changepoint_analysis": {
+      "potential_changepoints": [],
+      "most_significant": null
+    },
+    "fx_commodities_analysis": {
+      "total_weeks_active": 6,
+      "total_revenue": 1.4581860233,
+      "avg_weekly_revenue": 0.24303100388333332,
+      "peak_week_revenue": 1.4109924566,
+      "peak_week_date": "2024-06-03"
+    }
+  },
+  "raw_data_summary": {
+    "crypto_transactions": 8,
+    "fx_commodities_weeks": 6,
+    "unique_crypto_users": 8
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "analysis_timestamp": "2025-08-29T23:19:27.573732",
+  "assumed_improvement_date": "2024-06-15",
+  "validation_tests": {
+    "daily_active_users": {
+      "before_stats": {
+        "n": 52,
+        "mean": 1274.9038461538462,
+        "std": 192.02239040354016,
+        "normality_p": 5.187409495632477e-22
+      },
+      "after_stats": {
+        "n": 39,
+        "mean": 1262.5641025641025,
+        "std": 127.71221655115949,
+        "normality_p": 9.086833030910243e-05
+      },
+      "effect_size": {
+        "cohens_d": -0.07567190757365058,
+        "interpretation": "negligible"
+      },
+      "statistical_tests": {
+        "independent_t_test": {
+          "t_statistic": -0.3475509834676461,
+          "p_value": 0.7289980096749933,
+          "significant_05": false,
+          "significant_01": false
+        },
+        "welch_t_test": {
+          "t_statistic": -0.36752390839103083,
+          "p_value": 0.7141119492430901,
+          "significant_05": false
+        },
+        "mann_whitney_u": {
+          "u_statistic": 739.5,
+          "p_value": 0.027963543948739296,
+          "significant_05": true
+        }
+      },
+      "variance_test": {
+        "levene_statistic": 0.030427605552017293,
+        "levene_p": 0.8619197168421475,
+        "equal_variances": true
+      },
+      "confidence_interval": {
+        "difference": -12.339743589743648,
+        "ci_95_lower": -79.05324742009245,
+        "ci_95_upper": 54.37376024060515,
+        "contains_zero": true
+      },
+      "power_analysis": {
+        "estimated_power": 0.06399125944740086,
+        "adequate_power": false
+      }
+    },
+    "daily_gp": {
+      "before_stats": {
+        "n": 52,
+        "mean": 35.078706326923076,
+        "std": 38.11083888584834,
+        "normality_p": 0.006869635308295648
+      },
+      "after_stats": {
+        "n": 39,
+        "mean": 43.33006982051282,
+        "std": 44.89060548592751,
+        "normality_p": 0.01931618350839257
+      },
+      "effect_size": {
+        "cohens_d": 0.19816459469647077,
+        "interpretation": "negligible"
+      },
+      "statistical_tests": {
+        "independent_t_test": {
+          "t_statistic": 0.9467790107787196,
+          "p_value": 0.34631493751155884,
+          "significant_05": false,
+          "significant_01": false
+        },
+        "welch_t_test": {
+          "t_statistic": 0.9248315691714348,
+          "p_value": 0.3580571463344242,
+          "significant_05": false
+        },
+        "mann_whitney_u": {
+          "u_statistic": 1113.0,
+          "p_value": 0.4295576480017125,
+          "significant_05": false
+        }
+      },
+      "variance_test": {
+        "levene_statistic": 0.587498266910312,
+        "levene_p": 0.4454164711029688,
+        "equal_variances": true
+      },
+      "confidence_interval": {
+        "difference": 8.251363493589743,
+        "ci_95_lower": -9.476495340570985,
+        "ci_95_upper": 25.97922232775047,
+        "contains_zero": true
+      },
+      "power_analysis": {
+        "estimated_power": 0.15014141586745855,
+        "adequate_power": false
+      }
+    },
+    "success_rate": {
+      "before_stats": {
+        "n": 52,
+        "mean": 0.5459271807411079,
+        "std": 0.06508656044844076,
+        "normality_p": 9.213124666056775e-15
+      },
+      "after_stats": {
+        "n": 39,
+        "mean": 0.5691901855229132,
+        "std": 0.07042836680576149,
+        "normality_p": 1.1084870150005741e-06
+      },
+      "effect_size": {
+        "cohens_d": 0.34306113684188533,
+        "interpretation": "small"
+      },
+      "statistical_tests": {
+        "independent_t_test": {
+          "t_statistic": 1.6289057419064867,
+          "p_value": 0.10686774594310307,
+          "significant_05": false,
+          "significant_01": false
+        },
+        "welch_t_test": {
+          "t_statistic": 1.6104847338015933,
+          "p_value": 0.11131500207725999,
+          "significant_05": false
+        },
+        "mann_whitney_u": {
+          "u_statistic": 1141.0,
+          "p_value": 0.3103428834252554,
+          "significant_05": false
+        }
+      },
+      "variance_test": {
+        "levene_statistic": 0.011790898961854234,
+        "levene_p": 0.9137753788926221,
+        "equal_variances": true
+      },
+      "confidence_interval": {
+        "difference": 0.02326300478180532,
+        "ci_95_lower": -0.005438350790096962,
+        "ci_95_upper": 0.0519643603537076,
+        "contains_zero": true
+      },
+      "power_analysis": {
+        "estimated_power": 0.3573283653020535,
+        "adequate_power": false
+      }
+    },
+    "avg_transaction_value": {
+      "before_stats": {
+        "n": 52,
+        "mean": 0.02335273076923077,
+        "std": 0.042941590367142055,
+        "normality_p": 1.1906177506616908e-11
+      },
+      "after_stats": {
+        "n": 39,
+        "mean": 0.03582566666666666,
+        "std": 0.037027639382332625,
+        "normality_p": 0.0562797585082694
+      },
+      "effect_size": {
+        "cohens_d": 0.31109385012741286,
+        "interpretation": "small"
+      },
+      "statistical_tests": {
+        "independent_t_test": {
+          "t_statistic": 1.4530760664702205,
+          "p_value": 0.14971952630706906,
+          "significant_05": false,
+          "significant_01": false
+        },
+        "welch_t_test": {
+          "t_statistic": 1.4842824917382489,
+          "p_value": 0.14133947578778444,
+          "significant_05": false
+        },
+        "mann_whitney_u": {
+          "u_statistic": 1133.0,
+          "p_value": 0.34193721375019526,
+          "significant_05": false
+        }
+      },
+      "variance_test": {
+        "levene_statistic": 0.06065949003732634,
+        "levene_p": 0.8060237581074077,
+        "equal_variances": true
+      },
+      "confidence_interval": {
+        "difference": 0.012472935897435887,
+        "ci_95_lower": -0.004224329000897829,
+        "ci_95_upper": 0.029170200795769603,
+        "contains_zero": true
+      },
+      "power_analysis": {
+        "estimated_power": 0.3031633660651935,
+        "adequate_power": false
+      }
+    },
+    "transactions_per_user": {
+      "before_stats": {
+        "n": 52,
+        "mean": 1.0002782107999422,
+        "std": 0.0004784785852008212,
+        "normality_p": 3.198851124189585e-08
+      },
+      "after_stats": {
+        "n": 39,
+        "mean": 1.0003242677084196,
+        "std": 0.0004344237349969297,
+        "normality_p": 0.06430820263168158
+      },
+      "effect_size": {
+        "cohens_d": 0.10078487361531706,
+        "interpretation": "negligible"
+      },
+      "statistical_tests": {
+        "independent_t_test": {
+          "t_statistic": 0.47247161101025636,
+          "p_value": 0.6377467273564417,
+          "significant_05": false,
+          "significant_01": false
+        },
+        "welch_t_test": {
+          "t_statistic": 0.479089265952608,
+          "p_value": 0.6330949447717524,
+          "significant_05": false
+        },
+        "mann_whitney_u": {
+          "u_statistic": 1118.0,
+          "p_value": 0.32573297555429004,
+          "significant_05": false
+        }
+      },
+      "variance_test": {
+        "levene_statistic": 0.223229423210172,
+        "levene_p": 0.6377467273567885,
+        "equal_variances": true
+      },
+      "confidence_interval": {
+        "difference": 4.6056908477476455e-05,
+        "ci_95_lower": -0.00014495988654065413,
+        "ci_95_upper": 0.00023707370349560704,
+        "contains_zero": true
+      },
+      "power_analysis": {
+        "estimated_power": 0.07499677789456742,
+        "adequate_power": false
+      }
+    }
+  },
+  "overall_assessment": {
+    "significant_metrics_count": 0,
+    "significant_metrics": [],
+    "has_meaningful_impact": false,
+    "confidence_level": "low"
+  },
+  "business_impact": {
+    "daily_gp_improvement_gbp": 8.251363493589743,
+    "annualized_estimate_gbp": 3011.747675160256,
+    "statistically_significant": false,
+    "confidence_interval_gbp": {
+      "lower": -3458.920799308409,
+      "upper": 9482.416149628922
+    }
+  }
+}
