@@ -45,7 +45,7 @@ datasets/
 progress/
 output/
 results/
-reports/
+# reports/  # Keep reports in version control
 *.pdf
 
 # Credentials and secrets
