@@ -210,3 +210,13 @@ Stop charging users to use us, and they might actually use us.
 **Executive View:** [← Executive Summary](EXECUTIVE_SUMMARY.md)  
 
 [↑ Back to Top](#specific-actions-to-convert-low-value-and-negative-users) | [← Back to README](../README.md)
+
+---
+
+## 📧 Contact
+
+- **Analysis**: AI Hive® System
+- **Data Source**: PostgreSQL `revolut_gp_analysis` database
+- **Version**: 3.0
+
+---

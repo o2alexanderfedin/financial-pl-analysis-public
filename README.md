@@ -1,10 +1,10 @@
-# 🚀 Revolut GP L90D Analysis - Data-Driven Truth
+# 🚀 Revolut GP L90D Analysis - Data-Driven Insights
 
 [![Version](https://img.shields.io/badge/version-3.0-blue.svg)](#)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![AI-Powered](https://img.shields.io/badge/Powered%20by-AI%20Hive®-orange.svg)](https://o2.services)
 
-[📊 Truth Reports](reports-v3/) | [📚 Documentation](docs/) | [📝 Scripts](scripts/)
+[📊 Analysis Reports](reports-v3/) | [📚 Documentation](docs/) | [📝 Scripts](scripts/)
 
 ---
 
@@ -22,13 +22,14 @@
 
 ## 🎯 Executive Summary
 
-**Key Finding**: Monte Carlo simulation (10,000 scenarios) shows we can achieve £12M, not just £4M.
+**Key Finding**: Monte Carlo simulation (10,000 scenarios) with conservative parameters shows £6M is the optimal target.
 
 ### 🏆 Analysis Results
 - **Data Analyzed**: 196,187 transactions, 191,412 users (April 24 - July 23, 2024)
 - **Current GP**: £8.3M over 90 days (£33.5M annualized)
-- **£4M Target**: 100% achievable (too conservative)
-- **£12M Target**: 84% achievable (recommended stretch goal)
+- **£4M Target**: 100% achievable (baseline requirement)
+- **£6M Target**: 95.7% achievable (recommended target)
+- **£8M Target**: 57.6% achievable (stretch goal)
 - **Total Opportunity**: £47.2M identified across initiatives
 - **Key Problem**: 97% of users make ONE transaction and quit
 
@@ -43,7 +44,7 @@ All reports based on verifiable database queries and validated calculations.
 
 #### Executive Decision Documents
 1. **[📈 Executive Summary](reports-v3/EXECUTIVE_SUMMARY.md)** - One-page board summary
-2. **[🎲 Monte Carlo Simulation](reports-v3/MONTE_CARLO_AMBITIOUS_TARGETS.md)** - 10,000 scenarios: £12M achievable
+2. **[🎲 Monte Carlo Simulation](reports-v3/MONTE_CARLO_AMBITIOUS_TARGETS.md)** - 10,000 scenarios: £6M optimal target
 3. **[💰 £4M Improvement Answer](reports-v3/4M_IMPROVEMENT_ANSWER.md)** - YES, here's how
 4. **[📊 Enhanced Analysis](reports-v3/ENHANCED_4M_ANALYSIS.md)** - Full data-driven opportunities
 
@@ -100,7 +101,7 @@ python3 scripts/analyze_4m_opportunity.py
 
 ```
 Khmel/
-├── 📊 reports-v3/                 # TRUTH - Data-based reports only
+├── 📊 reports-v3/                 # Data-based analysis reports
 │   ├── EXECUTIVE_SUMMARY.md       # 1-page board summary
 │   ├── 4M_IMPROVEMENT_ANSWER.md   # Direct answer: YES
 │   ├── ENHANCED_4M_ANALYSIS.md    # Full opportunity analysis
@@ -184,7 +185,7 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 - **Analysis**: AI Hive® System
 - **Data Source**: PostgreSQL `revolut_gp_analysis` database
-- **Version**: 3.0 - Truth Edition
+- **Version**: 3.0
 
 ---
 

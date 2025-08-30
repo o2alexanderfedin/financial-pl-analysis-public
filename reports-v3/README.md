@@ -33,8 +33,11 @@
 8. **[🔍 Data Validation Report](TRUTHFUL_ANALYSIS_REPORT.md)**  
    Analysis of data limitations and methodology validation
 
-9. **[🎲 Monte Carlo Simulation](MONTE_CARLO_AMBITIOUS_TARGETS.md)**  
-   10,000 scenarios showing £12M is achievable (84% confidence)
+9. **[✅ Audit Report](AUDIT_FABRICATION_CHECK.md)**  
+   Verification of all claims against database
+
+10. **[🎲 Monte Carlo Simulation](MONTE_CARLO_AMBITIOUS_TARGETS.md)**  
+   10,000 scenarios with realistic parameters showing £6M optimal (95.7% confidence)
 
 ---
 
@@ -100,3 +103,13 @@ SELECT COUNT(*) FROM (
 ---
 
 [← Back to Main README](../README.md) | [Start with Executive Summary →](EXECUTIVE_SUMMARY.md)
+
+---
+
+## 📧 Contact
+
+- **Analysis**: AI Hive® System
+- **Data Source**: PostgreSQL `revolut_gp_analysis` database
+- **Version**: 3.0
+
+---

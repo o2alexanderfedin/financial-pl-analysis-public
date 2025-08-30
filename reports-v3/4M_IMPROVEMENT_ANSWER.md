@@ -99,3 +99,13 @@ What we DON'T have in the data:
 **Methodology:** [How We Calculated This →](METHODOLOGY_AND_MODELS.md)  
 
 [↑ Back to Top](#can-revolut-achieve-4m-gp-improvement-data-based-answer) | [← Back to README](../README.md)
+
+---
+
+## 📧 Contact
+
+- **Analysis**: AI Hive® System
+- **Data Source**: PostgreSQL `revolut_gp_analysis` database
+- **Version**: 3.0
+
+---

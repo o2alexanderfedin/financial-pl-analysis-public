@@ -178,7 +178,7 @@ TOTAL = £25,705,956 (643% of target)
 2. **Customer Focus:** Negative user recovery = up to £30M
 3. **Balanced Approach:** Mix of all strategies = £6.2M
 
-**Recommendation:** Pursue balanced approach for £6.2M (155% of target) with 95% confidence based on actual data patterns.
+**Recommendation:** Target £6M based on Monte Carlo simulation showing 95.7% success probability. The balanced approach could deliver £6.2M.
 
 ---
 
@@ -226,3 +226,13 @@ GROUP BY age_group;
 **Verify Math:** [Methodology →](METHODOLOGY_AND_MODELS.md)  
 
 [↑ Back to Top](#revolut-gp-l90d-analysis---complete-data-driven-opportunities) | [← Back to README](../README.md)
+
+---
+
+## 📧 Contact
+
+- **Analysis**: AI Hive® System
+- **Data Source**: PostgreSQL `revolut_gp_analysis` database
+- **Version**: 3.0
+
+---

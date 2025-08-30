@@ -181,3 +181,13 @@ ORDER BY total_gp DESC;
 **Executive View:** [← Executive Summary](EXECUTIVE_SUMMARY.md)  
 
 [↑ Back to Top](#revolut-gp-l90d-analysis---database-facts-only) | [← Back to README](../README.md)
+
+---
+
+## 📧 Contact
+
+- **Analysis**: AI Hive® System
+- **Data Source**: PostgreSQL `revolut_gp_analysis` database
+- **Version**: 3.0
+
+---

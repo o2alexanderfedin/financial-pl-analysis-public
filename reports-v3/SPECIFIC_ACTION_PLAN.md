@@ -206,3 +206,13 @@ Double down on:
 **Executive View:** [← Executive Summary](EXECUTIVE_SUMMARY.md)  
 
 [↑ Back to Top](#specific-action-plan-based-on-actual-data) | [← Back to README](../README.md)
+
+---
+
+## 📧 Contact
+
+- **Analysis**: AI Hive® System
+- **Data Source**: PostgreSQL `revolut_gp_analysis` database
+- **Version**: 3.0
+
+---

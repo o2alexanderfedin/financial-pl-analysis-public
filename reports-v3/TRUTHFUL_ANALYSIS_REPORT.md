@@ -208,3 +208,13 @@ We cannot achieve the £4M improvement target based on the available data. The I
 **Executive View:** [← Executive Summary](EXECUTIVE_SUMMARY.md)  
 
 [↑ Back to Top](#revolut-gp-l90d-analysis---truthful-report-based-on-actual-data) | [← Back to README](../README.md)
+
+---
+
+## 📧 Contact
+
+- **Analysis**: AI Hive® System
+- **Data Source**: PostgreSQL `revolut_gp_analysis` database
+- **Version**: 3.0
+
+---

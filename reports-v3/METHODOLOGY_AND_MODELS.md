@@ -352,3 +352,13 @@ The £47.2M total opportunity and 8.5% required capture rate are mathematically 
 **Executive View:** [← Executive Summary](EXECUTIVE_SUMMARY.md)  
 
 [↑ Back to Top](#methodology--mathematical-models-documentation) | [← Back to README](../README.md)
+
+---
+
+## 📧 Contact
+
+- **Analysis**: AI Hive® System
+- **Data Source**: PostgreSQL `revolut_gp_analysis` database
+- **Version**: 3.0
+
+---
