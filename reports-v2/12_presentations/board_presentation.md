@@ -185,11 +185,11 @@ graph TD
 
 ```mermaid
 pie title Customer Value Generation (£M)
-    "Champions (40.5%)" : 163.4
-    "Potential Loyalists (3.8%)" : 12.1
-    "Cannot Lose (12.4%)" : 28.7
-    "Others (35.1%)" : 11.1
-    "At Risk (8.2%)" : 0.1
+    "Champions (40.5%)" : 40.5
+    "Potential Loyalists (3.8%)" : 3.8
+    "Cannot Lose (12.4%)" : 12.4
+    "Others (35.1%)" : 35.1
+    "At Risk (8.2%)" : 8.2
 ```
 
 ### Critical Customer Insights
