@@ -1,6 +1,6 @@
 # 🚀 Financial P&L Analysis Framework
 
-[![Version](https://img.shields.io/badge/version-0.2.1-blue.svg)](https://github.com/o2alexanderfedin/financial-pl-analysis/releases)
+[![Version](https://img.shields.io/badge/version-0.3.1-blue.svg)](https://github.com/o2alexanderfedin/financial-pl-analysis/releases)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![AI-Powered](https://img.shields.io/badge/Powered%20by-AI%20Hive®-orange.svg)](https://o2.services)
 
@@ -131,8 +131,8 @@ Complete collection of analysis deliverables:
 5. **[✅ Data Validation](reports/validation_report.md)** - 92/100 quality score
 
 ### 🔗 Quick Access to Key Findings
-- [Vending Machine Crisis Details](reports/root_cause_analysis_report.md#1-reward-program-mismanagement-£280m-impact-335)
-- [Partner Economics Breakdown](reports/root_cause_analysis_report.md#2-partner-cost-structure-breakdown-£316m-impact-379)
+- [Vending Machine Crisis Details](reports/root_cause_analysis_report.md#1-reward-program-mismanagement-280m-impact-335)
+- [Partner Economics Breakdown](reports/root_cause_analysis_report.md#2-partner-cost-structure-breakdown-316m-impact-379)
 - [Implementation Roadmap](reports/revolut_gp_executive_report.md#implementation-roadmap)
 - [SQL Optimization Queries](sql/gp_recovery_queries.sql)
 
@@ -227,7 +227,7 @@ Khmel/
 
 ### 📚 Key Documents
 - **[AI vs Human Efficiency Analysis](docs/AI_VS_HUMAN_EFFICIENCY_ANALYSIS.md)** - Comprehensive comparison
-- **[Analysis Decision Log](docs/ANALYSIS_DECISION_LOG.md)** - Complete methodology
+- **[Analysis Decision Log](reports/ANALYSIS_DECISION_LOG.md)** - Complete methodology
 - **[Simplified Analysis Plan](docs/analysis_plan_simplified.md)** - 5-step approach
 - **[Parallel Architecture](docs/parallel_execution_architecture.md)** - Technical details
 - **[Project Structure](PROJECT_STRUCTURE.md)** - File organization
@@ -279,7 +279,7 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 - **Repository**: [GitHub Issues](https://github.com/o2alexanderfedin/financial-pl-analysis/issues)
 - **Analysis**: AI Hive® System
-- **Version**: 0.2.1
+- **Version**: 0.3.1
 
 ---
 

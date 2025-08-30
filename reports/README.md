@@ -115,7 +115,7 @@
 
 - **Analysis Lead**: AI Hive® (AI Analysis System)
 - **Repository**: [GitHub - financial-pl-analysis](https://github.com/o2alexanderfedin/financial-pl-analysis)
-- **Version**: v0.2.1
+- **Version**: v0.3.1
 - **Last Updated**: August 29, 2024
 
 ---
