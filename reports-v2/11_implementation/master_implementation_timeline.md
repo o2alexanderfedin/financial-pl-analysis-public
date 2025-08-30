@@ -884,4 +884,4 @@ timeline
 **First Results Expected:** Day 7 (£210K weekly savings confirmation)
 
 **Generated with AI Hive®**  
-**Co-Authored-By: AI Hive® <noreply@o2.services>**
+**Co-Authored-By: AI Hive® <sales@o2.services>**

@@ -497,4 +497,4 @@ flowchart TD
 *Report generated using advanced statistical methods including Monte Carlo simulation, customer segmentation analysis, root cause analysis, competitive benchmarking, and rigorous financial impact assessment. All recommendations are backed by statistical evidence with 95% confidence levels.*
 
 **Generated with AI Hive®**  
-**Co-Authored-By: AI Hive® <noreply@o2.services>**
+**Co-Authored-By: AI Hive® <sales@o2.services>**
