@@ -1,0 +1,278 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Source Code Ontology Schema",
+  "type": "object",
+  "required": ["domain", "description", "last_updated", "source_file", "knowledge"],
+  "properties": {
+    "domain": {
+      "type": "string",
+      "description": "Knowledge domain identifier (e.g., 'memory_management', 'error_handling')"
+    },
+    "description": {
+      "type": "string",
+      "description": "Brief description of what this domain covers"
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of extraction (YYYY-MM-DD format)"
+    },
+    "source_file": {
+      "type": "string",
+      "description": "Name of the source file analyzed"
+    },
+    "version": {
+      "type": "string",
+      "description": "Version of the source code (if available)"
+    },
+    "knowledge": {
+      "type": "object",
+      "required": ["core_concepts", "question_patterns"],
+      "properties": {
+        "core_concepts": {
+          "type": "array",
+          "description": "Key concepts and components in this domain",
+          "items": {
+            "type": "object",
+            "required": ["concept", "description", "lines"],
+            "properties": {
+              "concept": {
+                "type": "string",
+                "description": "Name of the concept"
+              },
+              "description": {
+                "type": "string",
+                "description": "What this concept represents"
+              },
+              "lines": {
+                "type": "array",
+                "description": "Line numbers or ranges where this is defined/implemented",
+                "items": {
+                  "type": "integer"
+                },
+                "minItems": 1
+              },
+              "key_structure": {
+                "type": "string",
+                "description": "Primary data structure or type (optional)"
+              },
+              "key_structures": {
+                "type": "array",
+                "description": "Related data structures (optional)",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "methods": {
+                "type": "array",
+                "description": "Methods or functions involved (optional)",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "configuration": {
+                "type": "string",
+                "description": "Configuration options related to this concept (optional)"
+              },
+              "benefits": {
+                "type": "array",
+                "description": "Benefits or advantages (optional)",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "type": {
+                "type": "string",
+                "description": "Type identifier (optional)"
+              }
+            }
+          }
+        },
+        "question_patterns": {
+          "type": "array",
+          "description": "Common questions this knowledge answers",
+          "items": {
+            "type": "object",
+            "required": ["question", "answer", "references"],
+            "properties": {
+              "question": {
+                "type": "string",
+                "description": "Natural language question"
+              },
+              "answer": {
+                "type": "string",
+                "description": "Comprehensive answer based on code"
+              },
+              "references": {
+                "type": "array",
+                "description": "Line references supporting the answer",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "configuration_options": {
+          "type": "array",
+          "description": "Configuration parameters (optional)",
+          "items": {
+            "type": "object",
+            "required": ["option", "purpose", "lines"],
+            "properties": {
+              "option": {
+                "type": "string",
+                "description": "Configuration option name"
+              },
+              "value": {
+                "type": ["string", "number"],
+                "description": "Option value or constant"
+              },
+              "purpose": {
+                "type": "string",
+                "description": "What this option configures"
+              },
+              "lines": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              }
+            }
+          }
+        },
+        "patterns": {
+          "type": "array",
+          "description": "Design patterns or implementation patterns (optional)",
+          "items": {
+            "type": "object",
+            "required": ["pattern", "description", "lines"],
+            "properties": {
+              "pattern": {
+                "type": "string",
+                "description": "Pattern name"
+              },
+              "description": {
+                "type": "string",
+                "description": "How the pattern is used"
+              },
+              "implementation": {
+                "type": "string",
+                "description": "Implementation details"
+              },
+              "lines": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              }
+            }
+          }
+        },
+        "key_interfaces": {
+          "type": "array",
+          "description": "Important API interfaces (optional)",
+          "items": {
+            "type": "object",
+            "required": ["name", "purpose", "lines"],
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "Interface/function name"
+              },
+              "purpose": {
+                "type": "string",
+                "description": "What this interface does"
+              },
+              "lines": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              },
+              "thread_safety": {
+                "type": "string",
+                "description": "Thread safety characteristics"
+              }
+            }
+          }
+        },
+        "compilation_flags": {
+          "type": "array",
+          "description": "Compilation flags and defines (optional)",
+          "items": {
+            "type": "object",
+            "required": ["flag", "line"],
+            "properties": {
+              "flag": {
+                "type": "string",
+                "description": "Flag or define name"
+              },
+              "value": {
+                "type": ["string", "number"],
+                "description": "Flag value"
+              },
+              "line": {
+                "type": "integer",
+                "description": "Line where defined"
+              }
+            }
+          }
+        },
+        "error_categories": {
+          "type": "array",
+          "description": "Categories of errors (for error handling domain)",
+          "items": {
+            "type": "object",
+            "required": ["category", "base_code", "lines"],
+            "properties": {
+              "category": {
+                "type": "string"
+              },
+              "base_code": {
+                "type": "string"
+              },
+              "lines": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              },
+              "sub_codes": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "error_handling_patterns": {
+          "type": "array",
+          "description": "Error handling patterns (optional)",
+          "items": {
+            "type": "object",
+            "required": ["pattern", "description", "lines"],
+            "properties": {
+              "pattern": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "implementation": {
+                "type": "string"
+              },
+              "lines": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
