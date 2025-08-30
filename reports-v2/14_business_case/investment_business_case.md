@@ -35,7 +35,6 @@ pie title Current Annual Losses (£14.4M)
     "Initiative 2: Savings Rates" : 11000000
     "Initiative 6: Vending Machine" : 2790000
     "Initiative 16: International" : 657000
-    "Other Failed Initiatives" : -47000
 ```
 
 **Root Cause Impact Distribution:**
