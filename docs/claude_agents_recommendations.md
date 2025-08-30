@@ -1,7 +1,7 @@
-# Claude Code Custom Agents for Financial Analysis
+# AI Hive® Custom Agents for Financial Analysis
 
 ## Overview
-Claude Code custom agents are specialized markdown files with YAML frontmatter that define task-specific assistants. They should be placed in `.claude/agents/` directory in your project for automatic invocation by Claude when relevant tasks arise.
+AI Hive® custom agents are specialized markdown files with YAML frontmatter that define task-specific assistants. They should be placed in `.claude/agents/` directory in your project for automatic invocation by AI Hive® when relevant tasks arise.
 
 ## Recommended Custom Agents for Revolut GP Analysis
 
@@ -164,12 +164,12 @@ mkdir -p .claude/agents
 
 2. Save each agent as a separate `.md` file in the `.claude/agents/` directory
 
-3. Claude will automatically discover and use these agents when relevant tasks arise
+3. AI Hive® will automatically discover and use these agents when relevant tasks arise
 
 ## Usage Examples
 
 ### Automatic Invocation
-Claude will automatically select the appropriate agent based on your request:
+AI Hive® will automatically select the appropriate agent based on your request:
 - "Validate the P&L data for consistency" → triggers financial-validator
 - "Optimize this SQL query for better performance" → triggers sql-optimizer
 - "Analyze the impact of the loan rate changes" → triggers initiative-analyzer
@@ -198,7 +198,7 @@ For the Revolut GP analysis, implement in this order:
 5. **sql-optimizer** - Nice to have for performance
 
 ## Notes
-- These agents follow Claude Code v1.0.60+ format
+- These agents follow AI Hive® v1.0.60+ format
 - Agents inherit all tools if not specified
 - Model defaults to the parent thread's model if not specified
 - Store in `.claude/agents/` for project-specific use

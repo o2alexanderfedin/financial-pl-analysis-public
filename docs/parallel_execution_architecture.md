@@ -1,7 +1,7 @@
 # Parallel Execution Architecture for Financial Analysis
 
 ## Overview
-This document describes the parallel map/reduce architecture implemented across Claude Code agents and slash commands for efficient financial analysis. The system enables concurrent execution of independent tasks, intelligent context isolation, and systematic progress tracking.
+This document describes the parallel map/reduce architecture implemented across AI Hive® agents and slash commands for efficient financial analysis. The system enables concurrent execution of independent tasks, intelligent context isolation, and systematic progress tracking.
 
 ## Core Design Principles
 

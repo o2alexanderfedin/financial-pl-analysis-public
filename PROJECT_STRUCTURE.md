@@ -32,7 +32,7 @@ Khmel/
 │   ├── claude_agents_recommendations.md # AI agent architecture
 │   └── parallel_execution_architecture.md # Map/reduce implementation
 │
-├── .claude/                     # Claude Code configuration
+├── .claude/                     # AI Hive® configuration
 │   ├── agents/                         # Specialized analysis agents
 │   │   ├── financial-validator.md     # Data validation agent
 │   │   ├── initiative-analyzer.md     # Initiative impact agent
