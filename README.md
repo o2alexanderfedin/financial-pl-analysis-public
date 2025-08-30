@@ -1,6 +1,6 @@
 # 🚀 Revolut GP Transformation: Strategic Analysis Framework
 
-[![Version](https://img.shields.io/badge/version-2.0-blue.svg)](https://github.com/o2alexanderfedin/financial-pl-analysis/releases)
+[![Version](https://img.shields.io/badge/version-2.0-blue.svg)](#)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![AI-Powered](https://img.shields.io/badge/Powered%20by-AI%20Hive®-orange.svg)](https://o2.services)
 
@@ -74,7 +74,7 @@
 | 💱 FX Spread Optimization | -£840K/year | £600K | Months 3-6 |
 | **Total** | **-£8.4M/year** | **£3.9M** | **97% of target** |
 
-[🔍 View Root Cause Analysis](reports/root_cause_analysis_report.md) | [🎯 Initiative Impact](reports/initiative_impact_analysis.md)
+[🔍 View Root Cause Analysis](reports-v2/07_root_cause_analysis/) | [🎯 Initiative Impact](reports-v2/04_initiative_impact/consolidated_impact_matrix.md)
 
 ---
 
@@ -92,7 +92,7 @@
 ### Installation
 ```bash
 # Clone repository
-git clone https://github.com/o2alexanderfedin/financial-pl-analysis.git
+# Repository URL to be updated when available
 cd financial-pl-analysis
 
 # Set up database
@@ -244,14 +244,14 @@ Khmel/
 
 ### 📚 Key Documents
 - **[AI vs Human Efficiency Analysis](docs/AI_VS_HUMAN_EFFICIENCY_ANALYSIS.md)** - Comprehensive comparison
-- **[Analysis Decision Log](reports/ANALYSIS_DECISION_LOG.md)** - Complete methodology
+- **[Analysis Plan](docs/analysis_plan.md)** - Complete methodology
 - **[Simplified Analysis Plan](docs/analysis_plan_simplified.md)** - 5-step approach
 - **[Parallel Architecture](docs/parallel_execution_architecture.md)** - Technical details
 - **[Project Structure](PROJECT_STRUCTURE.md)** - File organization
 
 ### 🔗 External Resources
-- [GitHub Repository](https://github.com/o2alexanderfedin/financial-pl-analysis)
-- [Latest Release](https://github.com/o2alexanderfedin/financial-pl-analysis/releases/latest)
+- **Repository**: Available upon request
+- **Latest Version**: 2.0.0
 - [AI Hive® Documentation](https://docs.o2.services/ai-hive)
 
 ---
@@ -295,7 +295,7 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## 📧 Contact
 
-- **Repository**: [GitHub Issues](https://github.com/o2alexanderfedin/financial-pl-analysis/issues)
+- **Support**: Contact for repository access
 - **Analysis**: AI Hive® System
 - **Version**: Comprehensive Strategic Transformation
 
