@@ -1,0 +1,24 @@
+{
+  "total_losses": -7638.3372753124995,
+  "total_revenue": 15982.226401085201,
+  "net_pnl": 8343.889125772701,
+  "loss_categories": {
+    "total_loss": {
+      "Revolut Retail": -7557.029889207,
+      "Revolut Business": -81.2928789829,
+      "Treasury": -0.0145071226
+    },
+    "transaction_count": {
+      "Revolut Retail": 51263,
+      "Revolut Business": 434,
+      "Treasury": 22
+    },
+    "avg_loss": {
+      "Revolut Retail": -0.14741684819864231,
+      "Revolut Business": -0.18731078106658988,
+      "Treasury": -0.0006594146636363636
+    }
+  },
+  "negative_ltv_user_count": 50714,
+  "analysis_date": "2025-08-31T17:13:31.253445"
+}
